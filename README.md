@@ -1,10 +1,10 @@
-# MambaBack：SO101 抓球与投杯
+# MambaBack: SO101 Ball Pickup and Cup Tossing
 
-本指南按 `run.sh` 操作笔记整理为「电机校准 → 可选 home 示教 → 轨迹部署 → 球/夹爪校准 → 杯校准 → 投掷」。下面保留本组已用参数；按步骤分段运行，中间包含手动摆位和交互输入。仓库不提供把所有动作连续执行的一键 `run.sh`。
+This guide follows the original `run.sh` workflow notes: motor calibration → optional home teaching → trajectory deployment → ball/gripper calibration → cup calibration → tossing. The examples retain the team's working parameters. Run each step separately, allowing time for manual positioning and interactive prompts. The repository does not include a one-shot `run.sh` that executes every motion in sequence.
 
-## 0. 环境与设备
+## 0. Environment and Hardware
 
-使用已安装 LeRobot（Feetech）、NumPy 和 OpenCV 的 Python 3.12 环境；真机操作不需要 Isaac Sim。首次使用先克隆本仓库，在项目根目录安装：
+Use Python 3.12 with LeRobot (Feetech), NumPy, and OpenCV. Real-hardware operation does not require Isaac Sim. For a fresh setup, clone this repository and install from its root:
 
 ```bash
 git clone https://github.com/kl3259/robotics_tossing.git
@@ -19,12 +19,12 @@ USB_SERIAL=5A68012990
 CALIBRATION="$HOME/.cache/huggingface/lerobot/calibration/robots/so_follower/group9_follower.json"
 ```
 
-依赖固定到原项目记录的 LeRobot 源码版本，见 [requirements-arm.txt](requirements-arm.txt)。已配置环境直接进入本仓库的 `hardware/` 并设置以上变量。后续命令均在该目录执行。`sim_deploy.py`、`teach_replay.py` 默认串口和序列号与上面相同；更换设备时给这些命令加上 `--port "$PORT" --usb-serial "$USB_SERIAL"`。
+The LeRobot dependency is pinned to the revision recorded in the original project; see [requirements-arm.txt](requirements-arm.txt). If your environment is already configured, enter this repository's `hardware/` directory and set the variables above. Run all subsequent hardware commands from that directory. The default port and serial number in `sim_deploy.py` and `teach_replay.py` match these values. When using another controller, add `--port "$PORT" --usb-serial "$USB_SERIAL"` to those commands.
 
 <details>
-<summary>Intel Mac：使用 Conda 安装 CPU 版 PyTorch</summary>
+<summary>Intel Mac: install CPU PyTorch with Conda</summary>
 
-在仓库根目录执行以下步骤，替代上面的虚拟环境创建和依赖安装；随后进入 `hardware/` 并设置端口变量。
+From the repository root, use these commands instead of the virtual-environment creation and dependency installation above. Then enter `hardware/` and set the port variables.
 
 ```bash
 conda create -n so101-arm --override-channels -c conda-forge python=3.12 pytorch=2.10.0 torchvision=0.25.0 'numpy>=2,<2.3' pip
@@ -34,7 +34,7 @@ python -m pip install -c constraints-macos-intel.txt -r requirements-arm.txt
 
 </details>
 
-## 1. 电机校准（首次或重新装配后）
+## 1. Motor Calibration (First Setup or After Reassembly)
 
 ```bash
 lerobot-calibrate \
@@ -43,99 +43,99 @@ lerobot-calibrate \
   --robot.id=group9_follower
 ```
 
-校准保存到 `$CALIBRATION`。用于仿真映射的中位姿态应为：上臂竖直、前臂水平向前、手腕伸直、夹爪向前、底座朝前。
+Calibration is saved to `$CALIBRATION`. For the simulation-to-hardware mapping, the calibration middle pose should have the upper arm vertical, forearm horizontal and pointing forward, wrist straight, gripper pointing forward, and base facing forward.
 
-## 2. Home 与端点示教（可选，独立基础测试）
+## 2. Teach Home and a Throw Endpoint (Optional Standalone Test)
 
-此步骤用于 `so101_home_and_toss.py`；后面的 `sim_deploy.py` 使用保存的仿真轨迹，不依赖这组示教文件。先托住机械臂并释放力矩，再手动摆好持球 home。快照采用新建模式，不覆盖旧文件，因此每次重新示教使用新目录。
+This step uses `so101_home_and_toss.py`. The later `sim_deploy.py` workflow uses a saved simulation trajectory and does not depend on these taught poses. Support the arm, release torque, and manually place it in the ball-holding home pose. Snapshot files are created without overwriting existing files, so use a new directory for each teaching session.
 
 ```bash
 python teach_replay.py release
 POSE_DIR="poses/session_$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$POSE_DIR"
-# 手动摆好 home 后保存
+# Manually position the arm at home, then save the pose.
 python so101_home_and_toss.py teach-home --port "$PORT" --usb-serial "$USB_SERIAL" --home "$POSE_DIR/home.json"
 python so101_home_and_toss.py read --port "$PORT" --usb-serial "$USB_SERIAL" --snapshot "$POSE_DIR/start.json"
 python so101_home_and_toss.py plan --home "$POSE_DIR/home.json" --snapshot "$POSE_DIR/start.json"
 python so101_home_and_toss.py run --port "$PORT" --usb-serial "$USB_SERIAL" --home "$POSE_DIR/home.json"
 ```
 
-`run` 会执行回 home、摆臂、返回 home 的完整动作。若要示教带释放的投掷终点：托住机械臂、释放力矩，只改变肩抬升和腕俯仰并打开夹爪；肩摆至少 12°，两个运动关节各距 home 不超过 30°。
+`run` executes the full sequence: move to home, swing, and return home. To teach a throw endpoint with release, support the arm and release torque, then change only shoulder lift and wrist flexion and open the gripper. The shoulder movement must be at least 12°, and each of the two moving joints must remain within 30° of home.
 
 ```bash
 python teach_replay.py release
-# 手动摆好终点，夹爪打开
+# Manually position the arm at the throw endpoint with the gripper open.
 python so101_home_and_toss.py read --port "$PORT" --usb-serial "$USB_SERIAL" --snapshot "$POSE_DIR/throw_end.json"
-# 手动回 home、恢复持球姿态，然后记录新的起点
+# Manually return home, restore the ball-holding pose, and capture a new start pose.
 python so101_home_and_toss.py read --port "$PORT" --usb-serial "$USB_SERIAL" --snapshot "$POSE_DIR/throw_start.json"
 python so101_home_and_toss.py plan --home "$POSE_DIR/home.json" --snapshot "$POSE_DIR/throw_start.json" --throw-end "$POSE_DIR/throw_end.json"
 python so101_home_and_toss.py run --port "$PORT" --usb-serial "$USB_SERIAL" --home "$POSE_DIR/home.json" --throw-end "$POSE_DIR/throw_end.json"
 ```
 
-`read` 只记录姿态，不会把机械臂移回 home；`plan --snapshot` 只做离线检查，不保存执行计划，所以 `run` 也要传入相同的 `--home` 和 `--throw-end`。
+`read` only records the pose; it does not move the arm home. `plan --snapshot` performs an offline check without saving an execution plan, so pass the same `--home` and `--throw-end` arguments to `run`.
 
-## 3. 部署仿真轨迹
+## 3. Deploy the Simulation Trajectory
 
 ```bash
 python sim_deploy.py convert --calibration "$CALIBRATION"
 python sim_deploy.py run
 ```
 
-`convert` 离线转换并检查轨迹；`run` 按提示逐段执行抓取、准备和挥臂。默认输入为 `../artifacts/kobe_throw/run_001/demos/episode_500000.npz`。这里显式指定 `group9_follower.json`，因为脚本原默认文件名为 `group9.json`。
+`convert` converts and checks the trajectory offline. `run` prompts you through pickup, preparation, and swing. The default input is `../artifacts/kobe_throw/run_001/demos/episode_500000.npz`. Specify `group9_follower.json` explicitly because the script's default calibration filename is `group9.json`.
 
-## 4. 球视觉与夹爪校准
+## 4. Ball Vision and Gripper Calibration
 
-按提示把球放到夹爪正下方，校准期间保持球不动。`2409` 是本组夹住球时的编码器值，换夹爪配置需重新测量。
+When prompted, place the ball directly beneath the gripper and keep it still during calibration. `2409` is the team's gripper encoder value for holding the ball; measure it again if the gripper configuration changes.
 
 ```bash
 python sim_deploy.py vision-calibrate --camera 0 --grip-closed-raw 2409
-# 托住机械臂后释放力矩
+# Support the arm before releasing torque.
 python teach_replay.py release
 python sim_deploy.py grip-calibrate --grip-load 200
 
-# 试跑：找球、抓球、按固定方向投掷
+# Trial: find the ball, pick it up, and throw in a fixed direction.
 python sim_deploy.py vision --swing-speed 0.5 --pick-depth-mm 15
-# 可选：提高挥臂速度
+# Optional: increase swing speed.
 python sim_deploy.py vision --swing-speed 0.6 --pick-depth-mm 15
 ```
 
-`vision` 不搜索杯子。`--pick-depth-mm 15` 是夹取时指尖相对球心的高度（mm）。视觉校准保存在 `vision/vision_calibration.json`；相机安装、电机校准或关节映射变化后，重新做本节及杯校准。
+`vision` does not search for the cup. `--pick-depth-mm 15` sets the fingertips' height relative to the ball center during pickup, in millimeters. Vision calibration is stored in `vision/vision_calibration.json`. Repeat this section and cup calibration after changing the camera mount, motor calibration, or joint mapping.
 
-## 5. 杯识别与近/远视角校准
+## 5. Cup Detection and Near/Far View Calibration
 
-默认识别橙色球、红色杯。杯放在机械臂左侧（−90°），交互提示时输入从底座旋转轴到杯中心的距离，单位 cm。
+The default colors are an orange ball and a red cup. Place the cup to the arm's left (−90°). When prompted, enter the distance from the base rotation axis to the cup center in centimeters.
 
 ```bash
 python sim_deploy.py camera-check --camera 0
-# 近杯：提示距离时输入 30
+# Near cup: enter 30 when prompted for the distance.
 python sim_deploy.py cup-calibrate --calibrate-angle-deg -90
-# 远杯：提示距离时输入 65
+# Far cup: enter 65 when prompted for the distance.
 python sim_deploy.py cup-calibrate --cup-view far --calibrate-angle-deg -90
 
 python sim_deploy.py find-cup
-# 可选：仅使用远杯视角
+# Optional: search using only the far view.
 python sim_deploy.py find-cup --cup-views far
 ```
 
-## 6. 日常操作：找杯 → 抓球 → 投掷
+## 6. Daily Operation: Find the Cup → Pick Up the Ball → Throw
 
-完成校准且设备配置未变时，直接运行：
+Once calibration is complete and the hardware configuration is unchanged, run:
 
 ```bash
 python sim_deploy.py cup-throw --pick-depth-mm 15
-# 可选：瞄准方向向右修正 2°
+# Optional: adjust the aiming direction 2° to the right.
 python sim_deploy.py cup-throw --pick-depth-mm 15 --aim-angle-offset-deg 2
 
-# 操作结束，托住机械臂后释放力矩
+# When finished, support the arm before releasing torque.
 python teach_replay.py release
 ```
 
-`cup-throw` 默认挥臂速度为 `0.6`，只根据杯位置调整方向；默认不会按杯距自动改变速度。运行后力矩保持开启，释放前需要托住机械臂。
+By default, `cup-throw` uses a swing speed of `0.6` and adjusts only the direction based on the cup position. It does not automatically adjust speed for cup distance. Torque remains enabled after the throw; support the arm before releasing it.
 
-## 仿真与项目资料
+## Simulation and Project References
 
-上传内容遵循源项目 `.gitignore`，不包含 `third_party/`、`work/`、运行日志和机器人 USD。需要重新运行仿真时，在支持的 Windows/NVIDIA 环境运行 `setup.ps1` 获取依赖和机器人资产；详细步骤见下方仿真说明。
+This repository follows the original project's `.gitignore`: `third_party/`, `work/`, runtime logs, and the robot USD asset are excluded. To rerun the simulation, use `setup.ps1` on a supported Windows/NVIDIA system to obtain dependencies and robot assets. See the original simulation documentation below for details.
 
-- [原始仿真说明、训练与评估](SIMULATION.md)
-- [Kobe 投杯任务](kobe_throw/README.md) · [ASAP 模块](asap_so101/README.md)
-- [原真机环境版本记录](hardware-environment.json)
+- [Original simulation, training, and evaluation guide (Chinese)](SIMULATION.md)
+- [Kobe cup-tossing task (Chinese)](kobe_throw/README.md) · [ASAP module (Chinese)](asap_so101/README.md)
+- [Original hardware environment versions](hardware-environment.json)
