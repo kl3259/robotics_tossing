@@ -7,8 +7,8 @@
 使用已安装 LeRobot（Feetech）、NumPy 和 OpenCV 的 Python 3.12 环境；真机操作不需要 Isaac Sim。首次使用先克隆本仓库，在项目根目录安装：
 
 ```bash
-git clone https://github.com/kl3259/mambaback-sim.git
-cd mambaback-sim
+git clone https://github.com/kl3259/robotics_tossing.git
+cd robotics_tossing
 python3.12 -m venv .venv-arm
 source .venv-arm/bin/activate
 python -m pip install -r requirements-arm.txt
