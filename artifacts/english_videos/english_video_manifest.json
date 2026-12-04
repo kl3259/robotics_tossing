@@ -1,0 +1,63 @@
+{
+  "method": "Recomposition of saved raw simulation frames with English text; no new training or rollout.",
+  "videos": [
+    {
+      "output": "SO101_ASAP_Kobe_comparison_EN.mp4",
+      "title": "SO101 | Kobe Arm Motion: Before and After Adaptation",
+      "frames": 360,
+      "fps": 30,
+      "seconds": 12.0,
+      "size": [
+        1280,
+        720
+      ],
+      "sources": [
+        {
+          "path": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\asap\\run_001\\demos\\pretrain_500000.mp4",
+          "sha256": "e165629eaaf48375e4d268698bbaf50a9e7601530fdf32c68717d0fdba1e1bbd"
+        },
+        {
+          "path": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\asap\\run_001\\demos\\finetune_500000.mp4",
+          "sha256": "f1940cf2e1f392f6975190c519128cf2cabf20e060f805797c1c6419566b62ec"
+        },
+        {
+          "path": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\asap\\run_001\\demos\\pretrain_500001.mp4",
+          "sha256": "6ea754baee64d3b96279a4ebeeabe9b035a57940cf8a26b30d436ec5a7f9ca6a"
+        },
+        {
+          "path": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\asap\\run_001\\demos\\finetune_500001.mp4",
+          "sha256": "5b644868c33671243f7b858f13829594a67756405d7d1944c9dbb18aafceb463"
+        },
+        {
+          "path": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\asap\\run_001\\demos\\pretrain_500002.mp4",
+          "sha256": "523979de06ddceae6cf662c64537b642426d083162d2bfbba568dcf4f13c1aa6"
+        },
+        {
+          "path": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\asap\\run_001\\demos\\finetune_500002.mp4",
+          "sha256": "7c803f12ecd33a7a1867e8e03ebf828868f5f14959a7bb919e31258e9d82e308"
+        }
+      ],
+      "metrics_sha256": "a2e346bd2f14a79cfa441fdb9d411b7ee453726094b0d6996671d68ac7550768",
+      "output_sha256": "116e9e378b2bab87299d3845188b7ac6c593caf7e1b12491aadfe0061fd1aa9d",
+      "decoded_frame_count": 360,
+      "validation": "All output frames decoded; size, fps, and duration match."
+    },
+    {
+      "output": "SO101_Kobe_pickup_throw_far_cup_EN.mp4",
+      "title": "SO101 | Kobe-Inspired Pick-and-Throw",
+      "frames": 1060,
+      "fps": 60,
+      "seconds": 17.666666666666668,
+      "size": [
+        1280,
+        720
+      ],
+      "source": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\kobe_throw\\run_001\\demos\\raw_500000.mp4",
+      "source_sha256": "94d41314fd83087d681770fd2fdd13764dc5fe97516fd5b483cb62a4b71a658f",
+      "metrics_sha256": "94458b32ea90561c44cb653aa345c04908814c6ea9c9287d859d33fb58ac48bf",
+      "output_sha256": "d8d7c59961353bd438059872ee592447c53ec646defc2358d7dd66eb0ce49e8c",
+      "decoded_frame_count": 1060,
+      "validation": "All output frames decoded; size, fps, and duration match."
+    }
+  ]
+}

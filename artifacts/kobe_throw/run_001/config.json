@@ -1,0 +1,46 @@
+{
+  "ball": [
+    0.0025,
+    -0.22,
+    0.0205
+  ],
+  "cup": [
+    0.52,
+    -0.05,
+    0.0
+  ],
+  "ball_to_cup_xy_m": 0.5447074903101664,
+  "control_hz": 60,
+  "physics_hz": 240,
+  "seconds": 12.0,
+  "swing_start_s": 7.6,
+  "parameter_names": [
+    "pan_offset_rad",
+    "shoot_duration_s",
+    "release_fraction",
+    "shoulder_bias_rad",
+    "elbow_bias_rad",
+    "wrist_bias_rad"
+  ],
+  "lower": [
+    -0.22,
+    0.22,
+    0.0,
+    -0.15,
+    -0.15,
+    -0.18
+  ],
+  "upper": [
+    0.22,
+    0.85,
+    0.65,
+    0.15,
+    0.15,
+    0.18
+  ],
+  "motion_source": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\assets\\asap\\kobe_so101_reference.npz",
+  "source_frames": "Kobe 77-95, retargeted; backswing index 24-80, shooting index 80-216",
+  "ball_state_written_only_at_reset": true,
+  "learned_grasp": false,
+  "method": "Physical parameter optimization of a retimed official Kobe arm reference; fixed IK pickup"
+}

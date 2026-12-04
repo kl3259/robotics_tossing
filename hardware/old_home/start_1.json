@@ -1,0 +1,66 @@
+{
+  "port": "/dev/cu.usbmodem5A680129901",
+  "usb_serial": "5A68012990",
+  "calibration": {
+    "shoulder_pan": {
+      "id": 1,
+      "drive_mode": 0,
+      "homing_offset": -1904,
+      "range_min": 766,
+      "range_max": 3234
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "drive_mode": 0,
+      "homing_offset": -1081,
+      "range_min": 906,
+      "range_max": 3244
+    },
+    "elbow_flex": {
+      "id": 3,
+      "drive_mode": 0,
+      "homing_offset": 1570,
+      "range_min": 1119,
+      "range_max": 3086
+    },
+    "wrist_flex": {
+      "id": 4,
+      "drive_mode": 0,
+      "homing_offset": 1016,
+      "range_min": 807,
+      "range_max": 3256
+    },
+    "wrist_roll": {
+      "id": 5,
+      "drive_mode": 0,
+      "homing_offset": 1528,
+      "range_min": 0,
+      "range_max": 4095
+    },
+    "gripper": {
+      "id": 6,
+      "drive_mode": 0,
+      "homing_offset": 1896,
+      "range_min": 2024,
+      "range_max": 3442
+    }
+  },
+  "registers": {
+    "Present_Position": {
+      "shoulder_pan": 1910,
+      "shoulder_lift": 942,
+      "elbow_flex": 3054,
+      "wrist_flex": 2930,
+      "wrist_roll": 1959,
+      "gripper": 2437
+    },
+    "Torque_Enable": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    }
+  }
+}

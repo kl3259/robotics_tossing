@@ -1,0 +1,12 @@
+{
+  "zero_delta": {
+    "mean_rmse_deg": 3.228322982788086,
+    "mean_reward": 0.4366784393787384
+  },
+  "learned_delta": {
+    "mean_rmse_deg": 1.1065665483474731,
+    "mean_reward": 0.9426490664482117
+  },
+  "window_steps": 60,
+  "selection_split": "validation"
+}

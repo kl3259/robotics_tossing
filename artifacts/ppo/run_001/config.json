@@ -1,0 +1,70 @@
+{
+  "num_envs": 128,
+  "iterations": 80,
+  "seed": 6341,
+  "out": "artifacts/ppo/run_001",
+  "validation_every": 10,
+  "algorithm": "PPO-Clip",
+  "clip_ratio": 0.2,
+  "target_kl": 0.025,
+  "update_epochs": 12,
+  "actor_lr": 0.0015,
+  "critic_lr": 0.003,
+  "max_grad_norm": 0.5,
+  "gamma": 1.0,
+  "entropy_bonus": 0.0,
+  "task": {
+    "ball_center": [
+      0.0025,
+      -0.22,
+      0.0205
+    ],
+    "cup_center": [
+      0.0025,
+      -0.43,
+      0.0
+    ],
+    "ball_xy_half_range_m": [
+      0.015,
+      0.015
+    ],
+    "cup_xy_half_range_m": [
+      0.04,
+      0.04
+    ],
+    "action_names": [
+      "pan_offset_rad",
+      "shoulder_rad",
+      "elbow_rad",
+      "wrist_rad",
+      "swing_duration_s",
+      "release_fraction"
+    ],
+    "action_center": [
+      0.0,
+      0.35,
+      -0.65,
+      1.2,
+      0.22,
+      0.65
+    ],
+    "action_scale": [
+      0.3,
+      0.22,
+      0.28,
+      0.24,
+      0.08,
+      0.18
+    ],
+    "physics_hz": 240,
+    "control_hz": 60,
+    "episode_seconds": 8.0,
+    "policy_type": "contextual PPO-Clip, one bounded throw macro-action per full physical episode",
+    "observation": "initial ball XY and target cup XY, normalized; simulator ground truth",
+    "grasp_controller": "scripted inverse kinematics; no learned grasp or vision"
+  },
+  "training_seed_start": 1000000,
+  "validation_seed_start": 40000,
+  "curriculum": "XY range scale: 0.5 at first update, linearly increases to 1.0 by update 20",
+  "selection": "highest validation success rate, then mean reward; validation seeds never used for gradients"
+}

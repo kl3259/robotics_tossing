@@ -1,0 +1,13 @@
+{
+  "target_trajectories": 64,
+  "rollout_windows": 256,
+  "window_steps": 60,
+  "zero_delta": {
+    "mean_rmse_deg": 3.2213847637176514,
+    "mean_reward": 0.4370001554489136
+  },
+  "learned_delta": {
+    "mean_rmse_deg": 1.1152962446212769,
+    "mean_reward": 0.9407056570053101
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "task": {
+    "ball_center": [
+      0.0025,
+      -0.22,
+      0.0205
+    ],
+    "cup_center": [
+      0.0025,
+      -0.43,
+      0.0
+    ],
+    "ball_xy_half_range_m": [
+      0.015,
+      0.015
+    ],
+    "cup_xy_half_range_m": [
+      0.04,
+      0.04
+    ],
+    "action_names": [
+      "pan_offset_rad",
+      "shoulder_rad",
+      "elbow_rad",
+      "wrist_rad",
+      "swing_duration_s",
+      "release_fraction"
+    ],
+    "action_center": [
+      0.0,
+      0.35,
+      -0.65,
+      1.2,
+      0.22,
+      0.65
+    ],
+    "action_scale": [
+      0.3,
+      0.22,
+      0.28,
+      0.24,
+      0.08,
+      0.18
+    ],
+    "physics_hz": 240,
+    "control_hz": 60,
+    "episode_seconds": 8.0,
+    "policy_type": "contextual PPO-Clip, one bounded throw macro-action per full physical episode",
+    "observation": "initial ball XY and target cup XY, normalized; simulator ground truth",
+    "grasp_controller": "scripted inverse kinematics; no learned grasp or vision"
+  },
+  "training_complete": true,
+  "training_episodes": 10240,
+  "iterations": 80,
+  "training_wall_seconds": 1254.5939999999828,
+  "best_iteration": 30,
+  "checkpoint_sha256": "6e24d61932167072ae1a6eee2ad3dc45635170528e1c4c36626e8bcde135d2e8",
+  "checkpoint": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\ppo\\run_001\\best.pt",
+  "held_out": {
+    "episodes": 256,
+    "successes": 256,
+    "success_rate": 1.0,
+    "wilson_95_interval": [
+      0.9852156082782743,
+      1.0
+    ],
+    "grasp_successes": 256,
+    "intentional_throws": 256,
+    "retained_2s": 256,
+    "mean_reward": 8.48935987842967
+  },
+  "fixed_parameter_baseline": {
+    "episodes": 256,
+    "successes": 213,
+    "success_rate": 0.83203125,
+    "wilson_95_interval": [
+      0.7814026427911687,
+      0.8728420970811228
+    ],
+    "grasp_successes": 256,
+    "intentional_throws": 219,
+    "retained_2s": 239,
+    "mean_reward": 7.516516076135826
+  },
+  "paired_comparison": {
+    "both_succeed": 213,
+    "ppo_only_succeeds": 43,
+    "baseline_only_succeeds": 0,
+    "both_fail": 0
+  },
+  "corner_stress": {
+    "episodes": 16,
+    "successes": 16,
+    "success_rate": 1.0,
+    "wilson_95_interval": [
+      0.8063865817272802,
+      1.0
+    ],
+    "grasp_successes": 16,
+    "intentional_throws": 16,
+    "retained_2s": 16,
+    "mean_reward": 8.454269074245438
+  },
+  "demo_attempts": 3,
+  "demo_successes": 3,
+  "demos": [
+    {
+      "seed": 50000,
+      "success": true,
+      "video": "ppo_seed_50000.mp4",
+      "gravity_check_passed": true,
+      "free_flight_median_az_m_s2": -9.798867225646973
+    },
+    {
+      "seed": 50058,
+      "success": true,
+      "video": "ppo_seed_50058.mp4",
+      "gravity_check_passed": true,
+      "free_flight_median_az_m_s2": -9.794961929321289
+    },
+    {
+      "seed": 50201,
+      "success": true,
+      "video": "ppo_seed_50201.mp4",
+      "gravity_check_passed": true,
+      "free_flight_median_az_m_s2": -9.79743766784668
+    }
+  ],
+  "validation_checks": {
+    "ppo_math": {
+      "tanh_ratio_matches_change_of_variables": true,
+      "ppo_upper_clip_gradient_zero": true
+    },
+    "physical_metrics": {
+      "original_success": true,
+      "continuous_contact_rejected": true,
+      "wrong_cup_rejected": true,
+      "missing_lift_rejected": true,
+      "translation_invariance": true
+    }
+  },
+  "source_sha256": {
+    "ppo_config.py": "60d97e2af59a58e417ecb734d7640c282f31e107112d4b3ec8096f9c4540af81",
+    "ppo_env.py": "6acc54be05d71840035d3835925eb75bb4ea634a549bff674337393a153e11d2",
+    "ppo_metrics.py": "c99189b07995602758cde127929ce1734f42abedd56aa7739bab1b988fae98ba",
+    "ppo_policy.py": "851ac8ce4e6688c6cac21ef1d3da35aba5dd5f3857577b7d9a7c9a54104ed2fe",
+    "train_ppo.py": "b5b65e48b5b079fbc9c1fb6322a7e6d8bf5a3c6cde68d9e70698513db179da00",
+    "evaluate_ppo.py": "ee041d3ac4d1f522dbea181ca22c1c9bc0df444764b7dc4d3c44937faa9a10b1",
+    "record_ppo.py": "68f5d5694eac99e6dc702a58ca8a90aebe08606060989ff0ee887e73d4c7da61"
+  },
+  "limitations": [
+    "One cup, limited planar position randomization, fixed ball/cup geometry and dynamics.",
+    "PPO chooses one throw macro-action per episode; IK grasp/lift and trajectory execution are scripted.",
+    "Simulator ground-truth ball/cup positions; no visual perception or online feedback correction.",
+    "Results are simulator-only. Real motor/friction/release calibration and deployment remain future work.",
+    "Demonstration videos are selected successful cases; full evaluation retains every failure."
+  ],
+  "saved_macro_action_replay": {
+    "seed": 50000,
+    "success": true,
+    "gravity_check_passed": true,
+    "max_ball_coordinate_difference_m": 0.0
+  }
+}

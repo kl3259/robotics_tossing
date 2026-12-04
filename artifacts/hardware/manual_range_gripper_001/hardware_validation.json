@@ -1,0 +1,26 @@
+{
+  "controller_usb_serial": "5A68012990",
+  "usb_identity_verified_by_unplug_test": true,
+  "manual_gripper_motion_degrees": 99.755859375,
+  "gripper_motor_id": 6,
+  "automated_excursion_degrees": 49.482421875,
+  "user_visually_confirmed_automated_motion": true,
+  "user_confirmation": "看到了，夹爪明显合拢又张开",
+  "all_torque_off_verified": true,
+  "full_arm_throw_completed": false,
+  "arm_positions_outside_recorded_calibration": [
+    {
+      "joint": "elbow_flex",
+      "position_raw": 2907,
+      "range_min": 1078,
+      "range_max": 2894
+    },
+    {
+      "joint": "wrist_flex",
+      "position_raw": 806,
+      "range_min": 827,
+      "range_max": 3028
+    }
+  ],
+  "next_step": "Inspect a current side view of the arm and tabletop before selecting a whole-arm starting pose."
+}

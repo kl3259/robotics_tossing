@@ -1,0 +1,3142 @@
+{
+  "task": "Physical pickup, retimed Kobe right-arm throw, distant cup retention",
+  "config": {
+    "ball": [
+      0.0025,
+      -0.22,
+      0.0205
+    ],
+    "cup": [
+      0.52,
+      -0.05,
+      0.0
+    ],
+    "ball_to_cup_xy_m": 0.5447074903101664,
+    "control_hz": 60,
+    "physics_hz": 240,
+    "seconds": 12.0,
+    "swing_start_s": 7.6,
+    "parameter_names": [
+      "pan_offset_rad",
+      "shoot_duration_s",
+      "release_fraction",
+      "shoulder_bias_rad",
+      "elbow_bias_rad",
+      "wrist_bias_rad"
+    ],
+    "lower": [
+      -0.22,
+      0.22,
+      0.0,
+      -0.15,
+      -0.15,
+      -0.18
+    ],
+    "upper": [
+      0.22,
+      0.85,
+      0.65,
+      0.15,
+      0.15,
+      0.18
+    ],
+    "motion_source": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\assets\\asap\\kobe_so101_reference.npz",
+    "source_frames": "Kobe 77-95, retargeted; backswing index 24-80, shooting index 80-216",
+    "ball_state_written_only_at_reset": true,
+    "learned_grasp": false,
+    "method": "Physical parameter optimization of a retimed official Kobe arm reference; fixed IK pickup"
+  },
+  "optimization": {
+    "method": "CEM",
+    "iterations": 12,
+    "episodes": 1152,
+    "elapsed_seconds": 197.0884199142456,
+    "best": {
+      "iteration": 11,
+      "parameters": [
+        -0.20671430221859888,
+        0.2393036906366805,
+        0.31317833392793964,
+        0.01957720755071659,
+        0.01960123713001804,
+        0.05657420637416789
+      ],
+      "success": true,
+      "pickup": true,
+      "held_in_shooting_pose": true,
+      "free_flight": true,
+      "rim_entry": true,
+      "retained_2s": true,
+      "reward": 15.497429688148728,
+      "rim_distance_m": 0.0046843066811561584,
+      "release_command_s": 7.674944731136402,
+      "flight_start_s": 7.733333333333333,
+      "flight_duration_s": 0.43333333333333335,
+      "flight_travel_m": 0.6183847784996033,
+      "launch_position": [
+        -0.06692981719970703,
+        -0.03980064392089844,
+        0.5074308514595032
+      ],
+      "launch_velocity": [
+        1.4899036884307861,
+        -0.0376177541911602,
+        0.9756233096122742
+      ],
+      "rim_crossing_xy": [
+        0.5190757513046265,
+        -0.05459222570061684
+      ],
+      "final_ball": [
+        0.5555734634399414,
+        -0.0916299819946289,
+        0.02799999713897705
+      ],
+      "max_ball_height_m": 0.5538347363471985,
+      "gravity_median_az": -9.79803466796875,
+      "gravity_check": true,
+      "retargeted_reference_tracking_rmse_deg": 20.91832160949707,
+      "ball_to_cup_xy_m": 0.5447074770927429
+    }
+  },
+  "test": {
+    "jitter": 1.0,
+    "episodes": [
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.482263123937575,
+        "rim_distance_m": 0.012320871464908123,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6181656122207642,
+        "launch_position": [
+          -0.06690692901611328,
+          -0.03980255126953125,
+          0.5074647665023804
+        ],
+        "launch_velocity": [
+          1.4893527030944824,
+          -0.03852588310837746,
+          0.9759730100631714
+        ],
+        "rim_crossing_xy": [
+          0.5189692974090576,
+          -0.054954126477241516
+        ],
+        "final_ball": [
+          0.4776468276977539,
+          -0.07387065887451172,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5539036989212036,
+        "gravity_median_az": -9.798036575317383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918317794799805,
+        "ball_to_cup_xy_m": 0.5493279695510864
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.495351893575343,
+        "rim_distance_m": 0.006300365086644888,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5957570672035217,
+        "launch_position": [
+          -0.041988372802734375,
+          -0.040607452392578125,
+          0.5219132900238037
+        ],
+        "launch_velocity": [
+          1.4947965145111084,
+          -0.04310310259461403,
+          0.8122413158416748
+        ],
+        "rim_crossing_xy": [
+          0.5212652683258057,
+          -0.05684848129749298
+        ],
+        "final_ball": [
+          0.47840213775634766,
+          -0.08170366287231445,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.55379718542099,
+        "gravity_median_az": -9.797050476074219,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918336868286133,
+        "ball_to_cup_xy_m": 0.55089271068573
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.367173293783036,
+        "rim_distance_m": 0.03404868394136429,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4,
+        "flight_travel_m": 0.58416748046875,
+        "launch_position": [
+          -0.04098320007324219,
+          -0.041773319244384766,
+          0.5220593810081482
+        ],
+        "launch_velocity": [
+          1.527569055557251,
+          -0.0831742063164711,
+          0.8230419754981995
+        ],
+        "rim_crossing_xy": [
+          0.536844789981842,
+          -0.07323506474494934
+        ],
+        "final_ball": [
+          0.5470685958862305,
+          -0.000751495361328125,
+          0.02799999713897705
+        ],
+        "max_ball_height_m": 0.5548425316810608,
+        "gravity_median_az": -9.793359756469727,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918365478515625,
+        "ball_to_cup_xy_m": 0.5421874523162842
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.365827493213539,
+        "rim_distance_m": 0.034224726259708405,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4,
+        "flight_travel_m": 0.5878725051879883,
+        "launch_position": [
+          -0.040393829345703125,
+          -0.04180550575256348,
+          0.522166907787323
+        ],
+        "launch_velocity": [
+          1.537062644958496,
+          -0.08721937239170074,
+          0.8219073414802551
+        ],
+        "rim_crossing_xy": [
+          0.5408539772033691,
+          -0.07478819787502289
+        ],
+        "final_ball": [
+          0.5666427612304688,
+          -0.036368608474731445,
+          0.0279999952763319
+        ],
+        "max_ball_height_m": 0.5548554062843323,
+        "gravity_median_az": -9.794961929321289,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918365478515625,
+        "ball_to_cup_xy_m": 0.5366694331169128
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.492732175995197,
+        "rim_distance_m": 0.007879975251853466,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6157717108726501,
+        "launch_position": [
+          -0.06722545623779297,
+          -0.03984665870666504,
+          0.5073745846748352
+        ],
+        "launch_velocity": [
+          1.4836294651031494,
+          -0.03650832176208496,
+          0.9759633541107178
+        ],
+        "rim_crossing_xy": [
+          0.5163532495498657,
+          -0.05420703440904617
+        ],
+        "final_ball": [
+          0.4817991256713867,
+          -0.021071553230285645,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5538124442100525,
+        "gravity_median_az": -9.798036575317383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918331146240234,
+        "ball_to_cup_xy_m": 0.5480265021324158
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.493627227606897,
+        "rim_distance_m": 0.007378267589956522,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6162129640579224,
+        "launch_position": [
+          -0.06715583801269531,
+          -0.03983592987060547,
+          0.5074278712272644
+        ],
+        "launch_velocity": [
+          1.4846769571304321,
+          -0.03724073991179466,
+          0.9764305353164673
+        ],
+        "rim_crossing_xy": [
+          0.5169551372528076,
+          -0.05448596179485321
+        ],
+        "final_ball": [
+          0.48604774475097656,
+          -0.01436758041381836,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5539125204086304,
+        "gravity_median_az": -9.798051834106445,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918325424194336,
+        "ball_to_cup_xy_m": 0.5501272082328796
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.48725011307336,
+        "rim_distance_m": 0.010441785678267479,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6161510944366455,
+        "launch_position": [
+          -0.0671834945678711,
+          -0.039839744567871094,
+          0.5074374079704285
+        ],
+        "launch_velocity": [
+          1.4845349788665771,
+          -0.037062693387269974,
+          0.9764846563339233
+        ],
+        "rim_crossing_xy": [
+          0.5168861150741577,
+          -0.05442217364907265
+        ],
+        "final_ball": [
+          0.5370426177978516,
+          -0.10025310516357422,
+          0.0279999990016222
+        ],
+        "max_ball_height_m": 0.5539271831512451,
+        "gravity_median_az": -9.798051834106445,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918325424194336,
+        "ball_to_cup_xy_m": 0.552302896976471
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.479720875963352,
+        "rim_distance_m": 0.013177103362977505,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.614058792591095,
+        "launch_position": [
+          -0.06744861602783203,
+          -0.03987693786621094,
+          0.5072506070137024
+        ],
+        "launch_velocity": [
+          1.4795469045639038,
+          -0.03451874852180481,
+          0.9762324094772339
+        ],
+        "rim_crossing_xy": [
+          0.5145143270492554,
+          -0.053458962589502335
+        ],
+        "final_ball": [
+          0.4837493896484375,
+          -0.019684791564941406,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5537154674530029,
+        "gravity_median_az": -9.798039436340332,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.9183292388916,
+        "ball_to_cup_xy_m": 0.5486478805541992
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.491382733891108,
+        "rim_distance_m": 0.008581364527344704,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6169003844261169,
+        "launch_position": [
+          -0.06707334518432617,
+          -0.039825439453125,
+          0.5074959993362427
+        ],
+        "launch_velocity": [
+          1.4863111972808838,
+          -0.03799834102392197,
+          0.9768679738044739
+        ],
+        "rim_crossing_xy": [
+          0.5178045034408569,
+          -0.054781220853328705
+        ],
+        "final_ball": [
+          0.569727897644043,
+          -0.07796955108642578,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5540241599082947,
+        "gravity_median_az": -9.798050880432129,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918312072753906,
+        "ball_to_cup_xy_m": 0.5461308360099792
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.495574720555684,
+        "rim_distance_m": 0.0061473785899579525,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6154489517211914,
+        "launch_position": [
+          -0.06732749938964844,
+          -0.03985261917114258,
+          0.5072834491729736
+        ],
+        "launch_velocity": [
+          1.48289954662323,
+          -0.03454182669520378,
+          0.9760172367095947
+        ],
+        "rim_crossing_xy": [
+          0.5159273743629456,
+          -0.05344066768884659
+        ],
+        "final_ball": [
+          0.4810318946838379,
+          -0.017595767974853516,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5537267923355103,
+        "gravity_median_az": -9.798036575317383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832733154297,
+        "ball_to_cup_xy_m": 0.5434480309486389
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.495139271167941,
+        "rim_distance_m": 0.006442969664931297,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.595099687576294,
+        "launch_position": [
+          -0.04190635681152344,
+          -0.04045295715332031,
+          0.5221002101898193
+        ],
+        "launch_velocity": [
+          1.4932440519332886,
+          -0.03959343582391739,
+          0.8127496838569641
+        ],
+        "rim_crossing_xy": [
+          0.5209559202194214,
+          -0.055378686636686325
+        ],
+        "final_ball": [
+          0.500823974609375,
+          -0.0018854141235351562,
+          0.02800000086426735
+        ],
+        "max_ball_height_m": 0.5540262460708618,
+        "gravity_median_az": -9.798444747924805,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918317794799805,
+        "ball_to_cup_xy_m": 0.5380573868751526
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.489168558524543,
+        "rim_distance_m": 0.009622658602893353,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6165022253990173,
+        "launch_position": [
+          -0.06706047058105469,
+          -0.039826154708862305,
+          0.5075850486755371
+        ],
+        "launch_velocity": [
+          1.4853230714797974,
+          -0.03923774138092995,
+          0.9781801104545593
+        ],
+        "rim_crossing_xy": [
+          0.5177373290061951,
+          -0.05527479574084282
+        ],
+        "final_ball": [
+          0.478363037109375,
+          -0.02682483196258545,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5542443990707397,
+        "gravity_median_az": -9.798079490661621,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91831398010254,
+        "ball_to_cup_xy_m": 0.552558422088623
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.470175681458532,
+        "rim_distance_m": 0.015992946922779083,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6029726266860962,
+        "launch_position": [
+          -0.04154825210571289,
+          -0.04089200496673584,
+          0.5219112038612366
+        ],
+        "launch_velocity": [
+          1.5126409530639648,
+          -0.05198802053928375,
+          0.8175660967826843
+        ],
+        "rim_crossing_xy": [
+          0.5294743776321411,
+          -0.06051760911941528
+        ],
+        "final_ball": [
+          0.4913210868835449,
+          -0.004308342933654785,
+          0.0280000027269125
+        ],
+        "max_ball_height_m": 0.5542383193969727,
+        "gravity_median_az": -9.794876098632812,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918352127075195,
+        "ball_to_cup_xy_m": 0.5411231517791748
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.471714852287644,
+        "rim_distance_m": 0.015572785399854183,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5992305278778076,
+        "launch_position": [
+          -0.04169178009033203,
+          -0.04072999954223633,
+          0.5215242505073547
+        ],
+        "launch_velocity": [
+          1.5034148693084717,
+          -0.04661226645112038,
+          0.8083446025848389
+        ],
+        "rim_crossing_xy": [
+          0.5238475799560547,
+          -0.05826370418071747
+        ],
+        "final_ball": [
+          0.5466117858886719,
+          -0.09317731857299805,
+          0.02799999713897705
+        ],
+        "max_ball_height_m": 0.5530837178230286,
+        "gravity_median_az": -9.797279357910156,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91834831237793,
+        "ball_to_cup_xy_m": 0.5505972504615784
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.407488098905471,
+        "rim_distance_m": 0.02831718698143959,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6080065369606018,
+        "launch_position": [
+          -0.04117584228515625,
+          -0.04178285598754883,
+          0.5221759080886841
+        ],
+        "launch_velocity": [
+          1.523895025253296,
+          -0.08328638225793839,
+          0.8237001895904541
+        ],
+        "rim_crossing_xy": [
+          0.5354562997817993,
+          -0.07329811900854111
+        ],
+        "final_ball": [
+          0.5748891830444336,
+          -0.04330158233642578,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5550138354301453,
+        "gravity_median_az": -9.793375015258789,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918365478515625,
+        "ball_to_cup_xy_m": 0.5417479276657104
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.495272156192964,
+        "rim_distance_m": 0.006354218348860741,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5970951318740845,
+        "launch_position": [
+          -0.041829586029052734,
+          -0.04055309295654297,
+          0.5215115547180176
+        ],
+        "launch_velocity": [
+          1.498226284980774,
+          -0.04082053154706955,
+          0.8066872954368591
+        ],
+        "rim_crossing_xy": [
+          0.5214281678199768,
+          -0.05589619651436806
+        ],
+        "final_ball": [
+          0.5586938858032227,
+          -0.0070400238037109375,
+          0.02799999713897705
+        ],
+        "max_ball_height_m": 0.5529330372810364,
+        "gravity_median_az": -9.797060012817383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918336868286133,
+        "ball_to_cup_xy_m": 0.5490448474884033
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.496938792406265,
+        "rim_distance_m": 0.005112302955240011,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6123639941215515,
+        "launch_position": [
+          -0.06771135330200195,
+          -0.03991127014160156,
+          0.5073015689849854
+        ],
+        "launch_velocity": [
+          1.4754842519760132,
+          -0.03353940322995186,
+          0.9774826765060425
+        ],
+        "rim_crossing_xy": [
+          0.5129303932189941,
+          -0.05310674011707306
+        ],
+        "final_ball": [
+          0.4753108024597168,
+          -0.020166397094726562,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5538911819458008,
+        "gravity_median_az": -9.798065185546875,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.9183292388916,
+        "ball_to_cup_xy_m": 0.5367379188537598
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.487555018553145,
+        "rim_distance_m": 0.010315912775695324,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5912467837333679,
+        "launch_position": [
+          -0.04281139373779297,
+          -0.0407862663269043,
+          0.5218484997749329
+        ],
+        "launch_velocity": [
+          1.4834073781967163,
+          -0.04532329738140106,
+          0.8169305324554443
+        ],
+        "rim_crossing_xy": [
+          0.517021119594574,
+          -0.05789117142558098
+        ],
+        "final_ball": [
+          0.5244255065917969,
+          0.0009121894836425781,
+          0.02800000086426735
+        ],
+        "max_ball_height_m": 0.5541227459907532,
+        "gravity_median_az": -9.798137664794922,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832733154297,
+        "ball_to_cup_xy_m": 0.5503624081611633
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.394501749611322,
+        "rim_distance_m": 0.03027312457561493,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6137555241584778,
+        "launch_position": [
+          -0.04034423828125,
+          -0.04179716110229492,
+          0.5221338868141174
+        ],
+        "launch_velocity": [
+          1.5381457805633545,
+          -0.08692850172519684,
+          0.821672797203064
+        ],
+        "rim_crossing_xy": [
+          0.5412494540214539,
+          -0.07466531544923782
+        ],
+        "final_ball": [
+          0.5551438331604004,
+          -0.014111518859863281,
+          0.0279999952763319
+        ],
+        "max_ball_height_m": 0.5548028945922852,
+        "gravity_median_az": -9.793331146240234,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918363571166992,
+        "ball_to_cup_xy_m": 0.5427964329719543
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.493977194096063,
+        "rim_distance_m": 0.007172605488449335,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6163133382797241,
+        "launch_position": [
+          -0.06714820861816406,
+          -0.03983581066131592,
+          0.5074372887611389
+        ],
+        "launch_velocity": [
+          1.4849164485931396,
+          -0.037306830286979675,
+          0.9764621257781982
+        ],
+        "rim_crossing_xy": [
+          0.5170679688453674,
+          -0.054513610899448395
+        ],
+        "final_ball": [
+          0.48055171966552734,
+          -0.0051271915435791016,
+          0.028000004589557648
+        ],
+        "max_ball_height_m": 0.5539250373840332,
+        "gravity_median_az": -9.798910140991211,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918319702148438,
+        "ball_to_cup_xy_m": 0.5376477837562561
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.460730783881136,
+        "rim_distance_m": 0.018365995958447456,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5978874564170837,
+        "launch_position": [
+          -0.04248380661010742,
+          -0.04142045974731445,
+          0.5219748616218567
+        ],
+        "launch_velocity": [
+          1.4993033409118652,
+          -0.06629245728254318,
+          0.8232486248016357
+        ],
+        "rim_crossing_xy": [
+          0.5246502161026001,
+          -0.06649667024612427
+        ],
+        "final_ball": [
+          0.5700411796569824,
+          -0.06564450263977051,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5547751188278198,
+        "gravity_median_az": -9.791728973388672,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918350219726562,
+        "ball_to_cup_xy_m": 0.5414344668388367
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.496495370548985,
+        "rim_distance_m": 0.00547025166451931,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.614989161491394,
+        "launch_position": [
+          -0.06735849380493164,
+          -0.039859771728515625,
+          0.5072552561759949
+        ],
+        "launch_velocity": [
+          1.4817898273468018,
+          -0.03451769798994064,
+          0.9758948683738708
+        ],
+        "rim_crossing_xy": [
+          0.5154212117195129,
+          -0.05343417823314667
+        ],
+        "final_ball": [
+          0.5710258483886719,
+          -0.05609893798828125,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5536863207817078,
+        "gravity_median_az": -9.798531532287598,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918338775634766,
+        "ball_to_cup_xy_m": 0.5416061282157898
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.475654281720269,
+        "rim_distance_m": 0.014442911371588707,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6115617156028748,
+        "launch_position": [
+          -0.06770038604736328,
+          -0.03989410400390625,
+          0.5072386264801025
+        ],
+        "launch_velocity": [
+          1.4735641479492188,
+          -0.0329655185341835,
+          0.9760591983795166
+        ],
+        "rim_crossing_xy": [
+          0.5118685960769653,
+          -0.052860625088214874
+        ],
+        "final_ball": [
+          0.47395801544189453,
+          -0.0366215705871582,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.5536861419677734,
+        "gravity_median_az": -9.797228813171387,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918336868286133,
+        "ball_to_cup_xy_m": 0.5483526587486267
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.425353370953093,
+        "rim_distance_m": 0.025397703051567078,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6071866750717163,
+        "launch_position": [
+          -0.041924476623535156,
+          -0.041472434997558594,
+          0.5219539403915405
+        ],
+        "launch_velocity": [
+          1.5226209163665771,
+          -0.06738334149122238,
+          0.8265372514724731
+        ],
+        "rim_crossing_xy": [
+          0.5346749424934387,
+          -0.06698672473430634
+        ],
+        "final_ball": [
+          0.49267101287841797,
+          -0.0005064010620117188,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5550280213356018,
+        "gravity_median_az": -9.793432235717773,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918392181396484,
+        "ball_to_cup_xy_m": 0.5558695793151855
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.448234809419098,
+        "rim_distance_m": 0.02110888622701168,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.607343852519989,
+        "launch_position": [
+          -0.04091084003448486,
+          -0.04121685028076172,
+          0.5219051837921143
+        ],
+        "launch_velocity": [
+          1.5230913162231445,
+          -0.06563115119934082,
+          0.8151835203170776
+        ],
+        "rim_crossing_xy": [
+          0.5335814952850342,
+          -0.06597482413053513
+        ],
+        "final_ball": [
+          0.5621662139892578,
+          -0.08595466613769531,
+          0.0279999952763319
+        ],
+        "max_ball_height_m": 0.5540339350700378,
+        "gravity_median_az": -9.793203353881836,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918338775634766,
+        "ball_to_cup_xy_m": 0.5485275983810425
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.414540599955243,
+        "rim_distance_m": 0.027200037613511086,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6076129674911499,
+        "launch_position": [
+          -0.04185843467712402,
+          -0.041486263275146484,
+          0.5219421982765198
+        ],
+        "launch_velocity": [
+          1.5236653089523315,
+          -0.06796183437108994,
+          0.8263165950775146
+        ],
+        "rim_crossing_xy": [
+          0.5350863933563232,
+          -0.06722107529640198
+        ],
+        "final_ball": [
+          0.5456974506378174,
+          0.008620738983154297,
+          0.02799999713897705
+        ],
+        "max_ball_height_m": 0.5549979209899902,
+        "gravity_median_az": -9.793420791625977,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918384552001953,
+        "ball_to_cup_xy_m": 0.5539681911468506
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.487929162807603,
+        "rim_distance_m": 0.010159343481063843,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6148281693458557,
+        "launch_position": [
+          -0.06737613677978516,
+          -0.03986072540283203,
+          0.5072581171989441
+        ],
+        "launch_velocity": [
+          1.4814045429229736,
+          -0.03448498249053955,
+          0.976022481918335
+        ],
+        "rim_crossing_xy": [
+          0.5152785181999207,
+          -0.05342336371541023
+        ],
+        "final_ball": [
+          0.4814192056655884,
+          -0.017730712890625,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5537018179893494,
+        "gravity_median_az": -9.798036575317383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832733154297,
+        "ball_to_cup_xy_m": 0.5498970150947571
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.485687451681212,
+        "rim_distance_m": 0.011064629070460796,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6108090877532959,
+        "launch_position": [
+          -0.06770563125610352,
+          -0.039893269538879395,
+          0.507168173789978
+        ],
+        "launch_velocity": [
+          1.4717576503753662,
+          -0.03262043371796608,
+          0.9768113493919373
+        ],
+        "rim_crossing_xy": [
+          0.5112667083740234,
+          -0.05272582173347473
+        ],
+        "final_ball": [
+          0.4925638437271118,
+          -0.09375810623168945,
+          0.028000004589557648
+        ],
+        "max_ball_height_m": 0.5536907315254211,
+        "gravity_median_az": -9.798050880432129,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832160949707,
+        "ball_to_cup_xy_m": 0.5387272238731384
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.456261843100739,
+        "rim_distance_m": 0.019390197470784187,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6006839871406555,
+        "launch_position": [
+          -0.04153752326965332,
+          -0.04085731506347656,
+          0.521588146686554
+        ],
+        "launch_velocity": [
+          1.506911277770996,
+          -0.051400136202573776,
+          0.8101697564125061
+        ],
+        "rim_crossing_xy": [
+          0.5257055163383484,
+          -0.060205623507499695
+        ],
+        "final_ball": [
+          0.5710146427154541,
+          -0.047698020935058594,
+          0.027999989688396454
+        ],
+        "max_ball_height_m": 0.5532994866371155,
+        "gravity_median_az": -9.797993659973145,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918344497680664,
+        "ball_to_cup_xy_m": 0.540763258934021
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.475459690831247,
+        "rim_distance_m": 0.01450075302273035,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6146129965782166,
+        "launch_position": [
+          -0.06736135482788086,
+          -0.03986358642578125,
+          0.5072031617164612
+        ],
+        "launch_velocity": [
+          1.4808851480484009,
+          -0.03451613709330559,
+          0.9755627512931824
+        ],
+        "rim_crossing_xy": [
+          0.5149686932563782,
+          -0.05343581736087799
+        ],
+        "final_ball": [
+          0.5777740478515625,
+          -0.06313419342041016,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5536009669303894,
+        "gravity_median_az": -9.798028945922852,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918336868286133,
+        "ball_to_cup_xy_m": 0.5534731149673462
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.483569980149568,
+        "rim_distance_m": 0.011856988072395325,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6163018345832825,
+        "launch_position": [
+          -0.06723225116729736,
+          -0.03983736038208008,
+          0.5072870850563049
+        ],
+        "launch_velocity": [
+          1.4849495887756348,
+          -0.03483034670352936,
+          0.9756707549095154
+        ],
+        "rim_crossing_xy": [
+          0.5167608857154846,
+          -0.053534261882305145
+        ],
+        "final_ball": [
+          0.47549283504486084,
+          -0.036919593811035156,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.553695797920227,
+        "gravity_median_az": -9.798038482666016,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832733154297,
+        "ball_to_cup_xy_m": 0.5512608885765076
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.44114679863875,
+        "rim_distance_m": 0.02252122387290001,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5980175137519836,
+        "launch_position": [
+          -0.04207468032836914,
+          -0.041217803955078125,
+          0.5222498178482056
+        ],
+        "launch_velocity": [
+          1.499805212020874,
+          -0.06220810115337372,
+          0.8269511461257935
+        ],
+        "rim_crossing_xy": [
+          0.5261198878288269,
+          -0.06478569656610489
+        ],
+        "final_ball": [
+          0.5819451808929443,
+          -0.03529167175292969,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5553581714630127,
+        "gravity_median_az": -9.796700477600098,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91834259033203,
+        "ball_to_cup_xy_m": 0.554055392742157
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.47417780321616,
+        "rim_distance_m": 0.014876263216137886,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6177859902381897,
+        "launch_position": [
+          -0.0670551061630249,
+          -0.03982830047607422,
+          0.507033109664917
+        ],
+        "launch_velocity": [
+          1.4885318279266357,
+          -0.034625742584466934,
+          0.9701531529426575
+        ],
+        "rim_crossing_xy": [
+          0.5171061754226685,
+          -0.053414564579725266
+        ],
+        "final_ball": [
+          0.4840583801269531,
+          -0.07750797271728516,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5528905987739563,
+        "gravity_median_az": -9.797924041748047,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.9183349609375,
+        "ball_to_cup_xy_m": 0.5509622097015381
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.496615903178341,
+        "rim_distance_m": 0.00537530705332756,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6122332215309143,
+        "launch_position": [
+          -0.06756842136383057,
+          -0.039887428283691406,
+          0.5071607232093811
+        ],
+        "launch_velocity": [
+          1.4751677513122559,
+          -0.03365284204483032,
+          0.9759836196899414
+        ],
+        "rim_crossing_xy": [
+          0.5125759840011597,
+          -0.05312240868806839
+        ],
+        "final_ball": [
+          0.47218239307403564,
+          -0.08430671691894531,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5536004304885864,
+        "gravity_median_az": -9.798036575317383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918319702148438,
+        "ball_to_cup_xy_m": 0.541728675365448
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.498225016493977,
+        "rim_distance_m": 0.0038924296386539936,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6139384508132935,
+        "launch_position": [
+          -0.06751871109008789,
+          -0.039885520935058594,
+          0.5072919130325317
+        ],
+        "launch_velocity": [
+          1.4792605638504028,
+          -0.034440651535987854,
+          0.9757909178733826
+        ],
+        "rim_crossing_xy": [
+          0.5142636299133301,
+          -0.053432222455739975
+        ],
+        "final_ball": [
+          0.4870566129684448,
+          -0.009708404541015625,
+          0.028000004589557648
+        ],
+        "max_ball_height_m": 0.5537126064300537,
+        "gravity_median_az": -9.798038482666016,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832733154297,
+        "ball_to_cup_xy_m": 0.5429982542991638
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.464165139284892,
+        "rim_distance_m": 0.017539435997605324,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6056196689605713,
+        "launch_position": [
+          -0.042122840881347656,
+          -0.04146432876586914,
+          0.5219388604164124
+        ],
+        "launch_velocity": [
+          1.5187206268310547,
+          -0.06652746349573135,
+          0.8267887234687805
+        ],
+        "rim_crossing_xy": [
+          0.5330418944358826,
+          -0.06665948778390884
+        ],
+        "final_ball": [
+          0.5751265287399292,
+          -0.06747078895568848,
+          0.027999991551041603
+        ],
+        "max_ball_height_m": 0.5550338625907898,
+        "gravity_median_az": -9.793432235717773,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918384552001953,
+        "ball_to_cup_xy_m": 0.5437016487121582
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.490970468561402,
+        "rim_distance_m": 0.008784542791545391,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.615867018699646,
+        "launch_position": [
+          -0.06718361377716064,
+          -0.03984379768371582,
+          0.5073890686035156
+        ],
+        "launch_velocity": [
+          1.4838457107543945,
+          -0.037080831825733185,
+          0.9760737419128418
+        ],
+        "rim_crossing_xy": [
+          0.516508936882019,
+          -0.054430052638053894
+        ],
+        "final_ball": [
+          0.46794140338897705,
+          -0.04431045055389404,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5538380146026611,
+        "gravity_median_az": -9.797870635986328,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832160949707,
+        "ball_to_cup_xy_m": 0.5471242070198059
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.491630020892204,
+        "rim_distance_m": 0.008457165211439133,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6157523989677429,
+        "launch_position": [
+          -0.06727111339569092,
+          -0.03984689712524414,
+          0.5072587132453918
+        ],
+        "launch_velocity": [
+          1.483625888824463,
+          -0.03477393835783005,
+          0.9755768179893494
+        ],
+        "rim_crossing_xy": [
+          0.5161680579185486,
+          -0.05352342873811722
+        ],
+        "final_ball": [
+          0.4999479055404663,
+          -0.09736204147338867,
+          0.028000004589557648
+        ],
+        "max_ball_height_m": 0.5536579489707947,
+        "gravity_median_az": -9.798028945922852,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.9183292388916,
+        "ball_to_cup_xy_m": 0.5498479604721069
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.436435449463099,
+        "rim_distance_m": 0.02341466210782528,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6074746251106262,
+        "launch_position": [
+          -0.041397809982299805,
+          -0.04170703887939453,
+          0.5220146775245667
+        ],
+        "launch_velocity": [
+          1.5227934122085571,
+          -0.07883282005786896,
+          0.8227198719978333
+        ],
+        "rim_crossing_xy": [
+          0.5345376133918762,
+          -0.07152348011732101
+        ],
+        "final_ball": [
+          0.5683743357658386,
+          -0.06978464126586914,
+          0.0279999952763319
+        ],
+        "max_ball_height_m": 0.5547708868980408,
+        "gravity_median_az": -9.793350219726562,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918367385864258,
+        "ball_to_cup_xy_m": 0.5343292355537415
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.428481749518735,
+        "rim_distance_m": 0.024853194132447243,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6055861115455627,
+        "launch_position": [
+          -0.042124390602111816,
+          -0.04146862030029297,
+          0.5219371318817139
+        ],
+        "launch_velocity": [
+          1.5186361074447632,
+          -0.06652602553367615,
+          0.8271469473838806
+        ],
+        "rim_crossing_xy": [
+          0.5330789089202881,
+          -0.06666728109121323
+        ],
+        "final_ball": [
+          0.5474924445152283,
+          0.009525299072265625,
+          0.02799999713897705
+        ],
+        "max_ball_height_m": 0.555061936378479,
+        "gravity_median_az": -9.793439865112305,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91838264465332,
+        "ball_to_cup_xy_m": 0.5569784641265869
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.499508285359227,
+        "rim_distance_m": 0.0020484894048422575,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6125357151031494,
+        "launch_position": [
+          -0.06757164001464844,
+          -0.03989887237548828,
+          0.5071983337402344
+        ],
+        "launch_velocity": [
+          1.47588312625885,
+          -0.03429785370826721,
+          0.9764484167098999
+        ],
+        "rim_crossing_xy": [
+          0.512965977191925,
+          -0.053393758833408356
+        ],
+        "final_ball": [
+          0.4801173210144043,
+          -0.010909080505371094,
+          0.028000004589557648
+        ],
+        "max_ball_height_m": 0.5536847114562988,
+        "gravity_median_az": -9.798051834106445,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918331146240234,
+        "ball_to_cup_xy_m": 0.5400211811065674
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.498382141544148,
+        "rim_distance_m": 0.0037161067593842745,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6174219250679016,
+        "launch_position": [
+          -0.06703424453735352,
+          -0.03981828689575195,
+          0.5073208212852478
+        ],
+        "launch_velocity": [
+          1.487603783607483,
+          -0.036668822169303894,
+          0.9746993780136108
+        ],
+        "rim_crossing_xy": [
+          0.517825186252594,
+          -0.05423377454280853
+        ],
+        "final_ball": [
+          0.4682154655456543,
+          -0.035523414611816406,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.5536324977874756,
+        "gravity_median_az": -9.79800796508789,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918319702148438,
+        "ball_to_cup_xy_m": 0.5381428003311157
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.481509861311284,
+        "rim_distance_m": 0.01258057076483965,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.613470196723938,
+        "launch_position": [
+          -0.06757068634033203,
+          -0.039890289306640625,
+          0.5073331594467163
+        ],
+        "launch_velocity": [
+          1.4781321287155151,
+          -0.03432130068540573,
+          0.9772549271583557
+        ],
+        "rim_crossing_xy": [
+          0.5140832662582397,
+          -0.05339815467596054
+        ],
+        "final_ball": [
+          0.5262558460235596,
+          -0.09705448150634766,
+          0.0279999990016222
+        ],
+        "max_ball_height_m": 0.5538999438285828,
+        "gravity_median_az": -9.798067092895508,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832160949707,
+        "ball_to_cup_xy_m": 0.5446824431419373
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.49242515997587,
+        "rim_distance_m": 0.008044897578656673,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6162624955177307,
+        "launch_position": [
+          -0.0671544075012207,
+          -0.039837002754211426,
+          0.5074418187141418
+        ],
+        "launch_velocity": [
+          1.4847948551177979,
+          -0.03732028231024742,
+          0.9765621423721313
+        ],
+        "rim_crossing_xy": [
+          0.5170361995697021,
+          -0.0545206144452095
+        ],
+        "final_ball": [
+          0.5045406818389893,
+          -0.10311627388000488,
+          0.02800000086426735
+        ],
+        "max_ball_height_m": 0.5539395809173584,
+        "gravity_median_az": -9.798810958862305,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832160949707,
+        "ball_to_cup_xy_m": 0.5382435321807861
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.444772545764145,
+        "rim_distance_m": 0.02180977165699005,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6060578227043152,
+        "launch_position": [
+          -0.04108619689941406,
+          -0.04115593433380127,
+          0.5218619704246521
+        ],
+        "launch_velocity": [
+          1.5199775695800781,
+          -0.06284135580062866,
+          0.8145650625228882
+        ],
+        "rim_crossing_xy": [
+          0.5320870280265808,
+          -0.064853236079216
+        ],
+        "final_ball": [
+          0.5748858451843262,
+          -0.06281113624572754,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5539392232894897,
+        "gravity_median_az": -9.794818878173828,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918344497680664,
+        "ball_to_cup_xy_m": 0.5509915351867676
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.360547075510825,
+        "rim_distance_m": 0.03490765765309334,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6078032851219177,
+        "launch_position": [
+          -0.0412144660949707,
+          -0.04178333282470703,
+          0.5221990346908569
+        ],
+        "launch_velocity": [
+          1.5233879089355469,
+          -0.08320236206054688,
+          0.8240896463394165
+        ],
+        "rim_crossing_xy": [
+          0.535315990447998,
+          -0.07327213138341904
+        ],
+        "final_ball": [
+          0.5194082260131836,
+          0.01413583755493164,
+          0.0279999990016222
+        ],
+        "max_ball_height_m": 0.5550694465637207,
+        "gravity_median_az": -9.795005798339844,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918365478515625,
+        "ball_to_cup_xy_m": 0.5480113625526428
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.497241399730942,
+        "rim_distance_m": 0.004852925427258015,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5951566696166992,
+        "launch_position": [
+          -0.041913509368896484,
+          -0.04050874710083008,
+          0.5220882892608643
+        ],
+        "launch_velocity": [
+          1.493342399597168,
+          -0.04125547409057617,
+          0.8131793737411499
+        ],
+        "rim_crossing_xy": [
+          0.5210632681846619,
+          -0.05606039613485336
+        ],
+        "final_ball": [
+          0.47700023651123047,
+          -0.03169441223144531,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.554050087928772,
+        "gravity_median_az": -9.797046661376953,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918312072753906,
+        "ball_to_cup_xy_m": 0.5491997003555298
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.491208991778556,
+        "rim_distance_m": 0.008667567744851112,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6164368391036987,
+        "launch_position": [
+          -0.06721258163452148,
+          -0.03983783721923828,
+          0.5072932839393616
+        ],
+        "launch_velocity": [
+          1.4852683544158936,
+          -0.0350167453289032,
+          0.975666344165802
+        ],
+        "rim_crossing_xy": [
+          0.5169087648391724,
+          -0.05361086130142212
+        ],
+        "final_ball": [
+          0.4563875198364258,
+          -0.05557060241699219,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.5537014603614807,
+        "gravity_median_az": -9.798582077026367,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832733154297,
+        "ball_to_cup_xy_m": 0.5390313863754272
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.499465663080723,
+        "rim_distance_m": 0.002135434653609991,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6163977980613708,
+        "launch_position": [
+          -0.06714153289794922,
+          -0.039836883544921875,
+          0.5074279308319092
+        ],
+        "launch_velocity": [
+          1.4851198196411133,
+          -0.03726097568869591,
+          0.9762786626815796
+        ],
+        "rim_crossing_xy": [
+          0.5171132683753967,
+          -0.054501600563526154
+        ],
+        "final_ball": [
+          0.4710664749145508,
+          -0.027062416076660156,
+          0.028000006452202797
+        ],
+        "max_ball_height_m": 0.5538972616195679,
+        "gravity_median_az": -9.798043251037598,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91830825805664,
+        "ball_to_cup_xy_m": 0.540955126285553
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.318911898949032,
+        "rim_distance_m": 0.03992355242371559,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4,
+        "flight_travel_m": 0.5830137133598328,
+        "launch_position": [
+          -0.041170597076416016,
+          -0.04177093505859375,
+          0.522167444229126
+        ],
+        "launch_velocity": [
+          1.524559736251831,
+          -0.08282490074634552,
+          0.8233129382133484
+        ],
+        "rim_crossing_xy": [
+          0.5356311798095703,
+          -0.07310691475868225
+        ],
+        "final_ball": [
+          0.5523929595947266,
+          -0.005122661590576172,
+          0.027999965474009514
+        ],
+        "max_ball_height_m": 0.5549730062484741,
+        "gravity_median_az": -9.793359756469727,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91836929321289,
+        "ball_to_cup_xy_m": 0.536681056022644
+      },
+      {
+        "success": false,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": false,
+        "reward": 7.460499061945925,
+        "rim_distance_m": 0.018420463427901268,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6014299392700195,
+        "launch_position": [
+          -0.04135608673095703,
+          -0.040798187255859375,
+          0.522273600101471
+        ],
+        "launch_velocity": [
+          1.5087454319000244,
+          -0.052535977214574814,
+          0.8169652223587036
+        ],
+        "rim_crossing_xy": [
+          0.5282666683197021,
+          -0.060634322464466095
+        ],
+        "final_ball": [
+          -0.3820662498474121,
+          1.9248020648956299,
+          -31.49071502685547
+        ],
+        "max_ball_height_m": 0.5545506477355957,
+        "gravity_median_az": -9.799911499023438,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.9183292388916,
+        "ball_to_cup_xy_m": 0.5533443093299866
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.484389528601657,
+        "rim_distance_m": 0.01155669242143631,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6162906289100647,
+        "launch_position": [
+          -0.06724786758422852,
+          -0.039839982986450195,
+          0.5072973370552063
+        ],
+        "launch_velocity": [
+          1.484925627708435,
+          -0.034719083458185196,
+          0.9757764935493469
+        ],
+        "rim_crossing_xy": [
+          0.5167620182037354,
+          -0.05349446088075638
+        ],
+        "final_ball": [
+          0.49029016494750977,
+          -0.09074044227600098,
+          0.028000004589557648
+        ],
+        "max_ball_height_m": 0.5537165999412537,
+        "gravity_median_az": -9.798501968383789,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.9183292388916,
+        "ball_to_cup_xy_m": 0.5441457629203796
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.44384402263855,
+        "rim_distance_m": 0.021994076669216156,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5991714000701904,
+        "launch_position": [
+          -0.04196977615356445,
+          -0.04119157791137695,
+          0.5222569108009338
+        ],
+        "launch_velocity": [
+          1.502727746963501,
+          -0.061603207141160965,
+          0.8266063928604126
+        ],
+        "rim_crossing_xy": [
+          0.5272682309150696,
+          -0.06452697515487671
+        ],
+        "final_ball": [
+          0.47175168991088867,
+          -0.0578150749206543,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.5553366541862488,
+        "gravity_median_az": -9.798322677612305,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918352127075195,
+        "ball_to_cup_xy_m": 0.5520795583724976
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.492374429993578,
+        "rim_distance_m": 0.008071825839579105,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6147912740707397,
+        "launch_position": [
+          -0.06738615036010742,
+          -0.03986215591430664,
+          0.5072670578956604
+        ],
+        "launch_velocity": [
+          1.4813146591186523,
+          -0.034453362226486206,
+          0.9761502742767334
+        ],
+        "rim_crossing_xy": [
+          0.5152633786201477,
+          -0.05341500788927078
+        ],
+        "final_ball": [
+          0.4708857536315918,
+          -0.036995887756347656,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.5537235736846924,
+        "gravity_median_az": -9.798036575317383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832733154297,
+        "ball_to_cup_xy_m": 0.5439659953117371
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.491050007800322,
+        "rim_distance_m": 0.008745708502829075,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6166315078735352,
+        "launch_position": [
+          -0.06721019744873047,
+          -0.03983259201049805,
+          0.5073056221008301
+        ],
+        "launch_velocity": [
+          1.4857444763183594,
+          -0.0348203182220459,
+          0.9756978154182434
+        ],
+        "rim_crossing_xy": [
+          0.5171103477478027,
+          -0.05352649837732315
+        ],
+        "final_ball": [
+          0.5389704704284668,
+          -0.09878349304199219,
+          0.0279999990016222
+        ],
+        "max_ball_height_m": 0.553716778755188,
+        "gravity_median_az": -9.798038482666016,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918323516845703,
+        "ball_to_cup_xy_m": 0.5483185648918152
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.492012481502119,
+        "rim_distance_m": 0.008261419832706451,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6159616708755493,
+        "launch_position": [
+          -0.0672159194946289,
+          -0.039847373962402344,
+          0.5073838829994202
+        ],
+        "launch_velocity": [
+          1.4840869903564453,
+          -0.03650786727666855,
+          0.9759604930877686
+        ],
+        "rim_crossing_xy": [
+          0.5165461301803589,
+          -0.05420051887631416
+        ],
+        "final_ball": [
+          0.5385475158691406,
+          -0.10072994232177734,
+          0.02799999713897705
+        ],
+        "max_ball_height_m": 0.5538215637207031,
+        "gravity_median_az": -9.798036575317383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918325424194336,
+        "ball_to_cup_xy_m": 0.5454157590866089
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.437115120540128,
+        "rim_distance_m": 0.023287801072001457,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.6021150350570679,
+        "launch_position": [
+          -0.0426177978515625,
+          -0.0413970947265625,
+          0.5219646692276001
+        ],
+        "launch_velocity": [
+          1.510064721107483,
+          -0.06303932517766953,
+          0.8279106616973877
+        ],
+        "rim_crossing_xy": [
+          0.5295038819313049,
+          -0.06528028845787048
+        ],
+        "final_ball": [
+          0.5106582641601562,
+          0.010717391967773438,
+          0.0280000027269125
+        ],
+        "max_ball_height_m": 0.5551528930664062,
+        "gravity_median_az": -9.793458938598633,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918378829956055,
+        "ball_to_cup_xy_m": 0.5487106442451477
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.481147021690077,
+        "rim_distance_m": 0.012703794054687023,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6157305240631104,
+        "launch_position": [
+          -0.06722259521484375,
+          -0.039847373962402344,
+          0.5073705315589905
+        ],
+        "launch_velocity": [
+          1.483533501625061,
+          -0.036589790135622025,
+          0.9758712649345398
+        ],
+        "rim_crossing_xy": [
+          0.5162954926490784,
+          -0.054238900542259216
+        ],
+        "final_ball": [
+          0.5020332336425781,
+          -0.0950937271118164,
+          0.0280000027269125
+        ],
+        "max_ball_height_m": 0.5537992715835571,
+        "gravity_median_az": -9.798402786254883,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918319702148438,
+        "ball_to_cup_xy_m": 0.543474018573761
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.497641837532582,
+        "rim_distance_m": 0.004486747086048126,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6151031851768494,
+        "launch_position": [
+          -0.06735420227050781,
+          -0.03985738754272461,
+          0.5072597861289978
+        ],
+        "launch_velocity": [
+          1.48206627368927,
+          -0.034476231783628464,
+          0.9758862853050232
+        ],
+        "rim_crossing_xy": [
+          0.5155342817306519,
+          -0.053416550159454346
+        ],
+        "final_ball": [
+          0.5034046173095703,
+          0.0046367645263671875,
+          0.02800000086426735
+        ],
+        "max_ball_height_m": 0.5536901354789734,
+        "gravity_median_az": -9.798038482666016,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.9183349609375,
+        "ball_to_cup_xy_m": 0.5429982542991638
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.490668285154808,
+        "rim_distance_m": 0.008930550888180733,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6182213425636292,
+        "launch_position": [
+          -0.06693077087402344,
+          -0.03980112075805664,
+          0.5074997544288635
+        ],
+        "launch_velocity": [
+          1.4894895553588867,
+          -0.03828601911664009,
+          0.9764665365219116
+        ],
+        "rim_crossing_xy": [
+          0.5191186666488647,
+          -0.05486544221639633
+        ],
+        "final_ball": [
+          0.5068731307983398,
+          -0.10882723331451416,
+          0.02800000086426735
+        ],
+        "max_ball_height_m": 0.5539878010749817,
+        "gravity_median_az": -9.799246788024902,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918315887451172,
+        "ball_to_cup_xy_m": 0.5356288552284241
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.49291721263843,
+        "rim_distance_m": 0.007778897415846586,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6176320314407349,
+        "launch_position": [
+          -0.06702804565429688,
+          -0.03981506824493408,
+          0.5073375701904297
+        ],
+        "launch_velocity": [
+          1.4881165027618408,
+          -0.0365348719060421,
+          0.9749398231506348
+        ],
+        "rim_crossing_xy": [
+          0.5180888772010803,
+          -0.05418037623167038
+        ],
+        "final_ball": [
+          0.4849281311035156,
+          -0.010820746421813965,
+          0.028000004589557648
+        ],
+        "max_ball_height_m": 0.5536732077598572,
+        "gravity_median_az": -9.798523902893066,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.91832160949707,
+        "ball_to_cup_xy_m": 0.5319929122924805
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.48238995839453,
+        "rim_distance_m": 0.012276609428226948,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6180328130722046,
+        "launch_position": [
+          -0.0669870376586914,
+          -0.03980827331542969,
+          0.507400393486023
+        ],
+        "launch_velocity": [
+          1.4890680313110352,
+          -0.03704458102583885,
+          0.9754214882850647
+        ],
+        "rim_crossing_xy": [
+          0.5186343789100647,
+          -0.05437631160020828
+        ],
+        "final_ball": [
+          0.46892642974853516,
+          -0.07102584838867188,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.5537840127944946,
+        "gravity_median_az": -9.798595428466797,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918319702148438,
+        "ball_to_cup_xy_m": 0.5455700755119324
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.422446890500023,
+        "rim_distance_m": 0.025893837213516235,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.5980989336967468,
+        "launch_position": [
+          -0.042507171630859375,
+          -0.0414423942565918,
+          0.5220603346824646
+        ],
+        "launch_velocity": [
+          1.4997955560684204,
+          -0.06712651252746582,
+          0.8241480588912964
+        ],
+        "rim_crossing_xy": [
+          0.5250352025032043,
+          -0.06684301793575287
+        ],
+        "final_ball": [
+          0.5781764984130859,
+          -0.041954994201660156,
+          0.027999993413686752
+        ],
+        "max_ball_height_m": 0.5549356341362,
+        "gravity_median_az": -9.798280715942383,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918357849121094,
+        "ball_to_cup_xy_m": 0.5542129874229431
+      },
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.497349642129102,
+        "rim_distance_m": 0.004756719805300236,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.733333333333333,
+        "flight_duration_s": 0.43333333333333335,
+        "flight_travel_m": 0.6165221929550171,
+        "launch_position": [
+          -0.06708717346191406,
+          -0.03983116149902344,
+          0.5074655413627625
+        ],
+        "launch_velocity": [
+          1.4853976964950562,
+          -0.0380999781191349,
+          0.9767585396766663
+        ],
+        "rim_crossing_xy": [
+          0.5173937082290649,
+          -0.05481649935245514
+        ],
+        "final_ball": [
+          0.49812984466552734,
+          -0.004422187805175781,
+          0.0280000027269125
+        ],
+        "max_ball_height_m": 0.5539829134941101,
+        "gravity_median_az": -9.798315048217773,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918312072753906,
+        "ball_to_cup_xy_m": 0.5354923009872437
+      }
+    ],
+    "success_count": 63,
+    "attempts": 64
+  },
+  "demos": {
+    "episodes": [
+      {
+        "success": true,
+        "pickup": true,
+        "held_in_shooting_pose": true,
+        "free_flight": true,
+        "rim_entry": true,
+        "retained_2s": true,
+        "reward": 15.471253153965911,
+        "rim_distance_m": 0.015699977055191994,
+        "release_command_s": 7.674944731136402,
+        "flight_start_s": 7.75,
+        "flight_duration_s": 0.4166666666666667,
+        "flight_travel_m": 0.599082350730896,
+        "launch_position": [
+          -0.041996024549007416,
+          -0.041178856045007706,
+          0.5221444368362427
+        ],
+        "launch_velocity": [
+          1.5025405883789062,
+          -0.06072510406374931,
+          0.8248677253723145
+        ],
+        "rim_crossing_xy": [
+          0.5267696380615234,
+          -0.06416548788547516
+        ],
+        "final_ball": [
+          0.4650006592273712,
+          -0.05246058851480484,
+          0.028000008314847946
+        ],
+        "max_ball_height_m": 0.555079460144043,
+        "gravity_median_az": -9.798198699951172,
+        "gravity_check": true,
+        "retargeted_reference_tracking_rmse_deg": 20.918352127075195,
+        "ball_to_cup_xy_m": 0.5447074770927429,
+        "seed": 500000,
+        "parameters": [
+          -0.20671430221859888,
+          0.2393036906366805,
+          0.31317833392793964,
+          0.01957720755071659,
+          0.01960123713001804,
+          0.05657420637416789
+        ],
+        "context": [
+          0.0024999999441206455,
+          -0.2199999988079071,
+          0.5199999809265137,
+          -0.05000000074505806
+        ],
+        "jitter": 0.0
+      }
+    ],
+    "success_count": 1,
+    "attempts": 1
+  },
+  "verification": {
+    "passed": true,
+    "test_success_count": 63,
+    "test_attempts": 64,
+    "test_checks": [
+      {
+        "episode": 0,
+        "success": true,
+        "fitted_gravity": -9.787849947646432,
+        "ballistic_fit_rmse_m": 4.967624090242141e-05,
+        "fk_max_error_m": 1.3448890496588796e-06,
+        "launch_vertical_velocity": 0.9759730100631714
+      },
+      {
+        "episode": 1,
+        "success": true,
+        "fitted_gravity": -9.78621493613841,
+        "ballistic_fit_rmse_m": 4.411408889377001e-05,
+        "fk_max_error_m": 1.9294327330810582e-06,
+        "launch_vertical_velocity": 0.8122413158416748
+      },
+      {
+        "episode": 2,
+        "success": true,
+        "fitted_gravity": -9.788056250744297,
+        "ballistic_fit_rmse_m": 3.901476821093021e-05,
+        "fk_max_error_m": 1.2669744997631657e-06,
+        "launch_vertical_velocity": 0.8230419754981995
+      },
+      {
+        "episode": 3,
+        "success": true,
+        "fitted_gravity": -9.788035594717499,
+        "ballistic_fit_rmse_m": 3.900763015137416e-05,
+        "fk_max_error_m": 1.2659583457991335e-06,
+        "launch_vertical_velocity": 0.8219073414802551
+      },
+      {
+        "episode": 4,
+        "success": true,
+        "fitted_gravity": -9.7878462616559,
+        "ballistic_fit_rmse_m": 4.965574138315918e-05,
+        "fk_max_error_m": 1.2883654716979425e-06,
+        "launch_vertical_velocity": 0.9759633541107178
+      },
+      {
+        "episode": 5,
+        "success": true,
+        "fitted_gravity": -9.787855115565637,
+        "ballistic_fit_rmse_m": 4.968913404915117e-05,
+        "fk_max_error_m": 1.2809229489587038e-06,
+        "launch_vertical_velocity": 0.9764305353164673
+      },
+      {
+        "episode": 6,
+        "success": true,
+        "fitted_gravity": -9.787849633248307,
+        "ballistic_fit_rmse_m": 4.964226684696765e-05,
+        "fk_max_error_m": 1.3536041482264046e-06,
+        "launch_vertical_velocity": 0.9764846563339233
+      },
+      {
+        "episode": 7,
+        "success": true,
+        "fitted_gravity": -9.78785237113199,
+        "ballistic_fit_rmse_m": 4.966399596040312e-05,
+        "fk_max_error_m": 1.3357651008473002e-06,
+        "launch_vertical_velocity": 0.9762324094772339
+      },
+      {
+        "episode": 8,
+        "success": true,
+        "fitted_gravity": -9.78785786818673,
+        "ballistic_fit_rmse_m": 4.9651008301076904e-05,
+        "fk_max_error_m": 1.3492371463761085e-06,
+        "launch_vertical_velocity": 0.9768679738044739
+      },
+      {
+        "episode": 9,
+        "success": true,
+        "fitted_gravity": -9.787845547710154,
+        "ballistic_fit_rmse_m": 4.967058603095306e-05,
+        "fk_max_error_m": 7.31168758052414e-07,
+        "launch_vertical_velocity": 0.9760172367095947
+      },
+      {
+        "episode": 10,
+        "success": true,
+        "fitted_gravity": -9.7862216900025,
+        "ballistic_fit_rmse_m": 4.409398704216003e-05,
+        "fk_max_error_m": 9.832198712593947e-07,
+        "launch_vertical_velocity": 0.8127496838569641
+      },
+      {
+        "episode": 11,
+        "success": true,
+        "fitted_gravity": -9.787889057463351,
+        "ballistic_fit_rmse_m": 4.96786013143833e-05,
+        "fk_max_error_m": 6.337756957674865e-07,
+        "launch_vertical_velocity": 0.9781801104545593
+      },
+      {
+        "episode": 12,
+        "success": true,
+        "fitted_gravity": -9.78631674844685,
+        "ballistic_fit_rmse_m": 4.409144660784878e-05,
+        "fk_max_error_m": 6.537975651018376e-07,
+        "launch_vertical_velocity": 0.8175660967826843
+      },
+      {
+        "episode": 13,
+        "success": true,
+        "fitted_gravity": -9.786136441406205,
+        "ballistic_fit_rmse_m": 4.412377981528147e-05,
+        "fk_max_error_m": 7.342447356626733e-07,
+        "launch_vertical_velocity": 0.8083446025848389
+      },
+      {
+        "episode": 14,
+        "success": true,
+        "fitted_gravity": -9.78643939646591,
+        "ballistic_fit_rmse_m": 4.410000132356579e-05,
+        "fk_max_error_m": 7.049846108338132e-07,
+        "launch_vertical_velocity": 0.8237001895904541
+      },
+      {
+        "episode": 15,
+        "success": true,
+        "fitted_gravity": -9.786100574959091,
+        "ballistic_fit_rmse_m": 4.411640377969601e-05,
+        "fk_max_error_m": 1.4769288748304882e-06,
+        "launch_vertical_velocity": 0.8066872954368591
+      },
+      {
+        "episode": 16,
+        "success": true,
+        "fitted_gravity": -9.787872371437789,
+        "ballistic_fit_rmse_m": 4.964969774235977e-05,
+        "fk_max_error_m": 1.1735613959136475e-06,
+        "launch_vertical_velocity": 0.9774826765060425
+      },
+      {
+        "episode": 17,
+        "success": true,
+        "fitted_gravity": -9.786307137945432,
+        "ballistic_fit_rmse_m": 4.4110165591004866e-05,
+        "fk_max_error_m": 9.533020854312339e-07,
+        "launch_vertical_velocity": 0.8169305324554443
+      },
+      {
+        "episode": 18,
+        "success": true,
+        "fitted_gravity": -9.786397773884616,
+        "ballistic_fit_rmse_m": 4.4090341515025596e-05,
+        "fk_max_error_m": 7.543660488293838e-07,
+        "launch_vertical_velocity": 0.821672797203064
+      },
+      {
+        "episode": 19,
+        "success": true,
+        "fitted_gravity": -9.787857655313,
+        "ballistic_fit_rmse_m": 4.9665260072213466e-05,
+        "fk_max_error_m": 5.362537364678801e-07,
+        "launch_vertical_velocity": 0.9764621257781982
+      },
+      {
+        "episode": 20,
+        "success": true,
+        "fitted_gravity": -9.786430159739435,
+        "ballistic_fit_rmse_m": 4.410898433140444e-05,
+        "fk_max_error_m": 4.917377460548676e-07,
+        "launch_vertical_velocity": 0.8232486248016357
+      },
+      {
+        "episode": 21,
+        "success": true,
+        "fitted_gravity": -9.787845089212885,
+        "ballistic_fit_rmse_m": 4.965642623405052e-05,
+        "fk_max_error_m": 6.895901535627573e-07,
+        "launch_vertical_velocity": 0.9758948683738708
+      },
+      {
+        "episode": 22,
+        "success": true,
+        "fitted_gravity": -9.787848493555098,
+        "ballistic_fit_rmse_m": 4.9672818173117386e-05,
+        "fk_max_error_m": 8.429972191345691e-07,
+        "launch_vertical_velocity": 0.9760591983795166
+      },
+      {
+        "episode": 23,
+        "success": true,
+        "fitted_gravity": -9.786498353234114,
+        "ballistic_fit_rmse_m": 4.41027415248787e-05,
+        "fk_max_error_m": 1.3468078341136549e-06,
+        "launch_vertical_velocity": 0.8265372514724731
+      },
+      {
+        "episode": 24,
+        "success": true,
+        "fitted_gravity": -9.786269471398173,
+        "ballistic_fit_rmse_m": 4.410356876027819e-05,
+        "fk_max_error_m": 1.1517267157841926e-06,
+        "launch_vertical_velocity": 0.8151835203170776
+      },
+      {
+        "episode": 25,
+        "success": true,
+        "fitted_gravity": -9.786491927295232,
+        "ballistic_fit_rmse_m": 4.411319751851736e-05,
+        "fk_max_error_m": 6.491892226401658e-07,
+        "launch_vertical_velocity": 0.8263165950775146
+      },
+      {
+        "episode": 26,
+        "success": true,
+        "fitted_gravity": -9.787843116037148,
+        "ballistic_fit_rmse_m": 4.966514212095114e-05,
+        "fk_max_error_m": 6.021253898724136e-07,
+        "launch_vertical_velocity": 0.976022481918335
+      },
+      {
+        "episode": 27,
+        "success": true,
+        "fitted_gravity": -9.787860288397304,
+        "ballistic_fit_rmse_m": 4.9660873232539184e-05,
+        "fk_max_error_m": 2.6375987302861393e-07,
+        "launch_vertical_velocity": 0.9768113493919373
+      },
+      {
+        "episode": 28,
+        "success": true,
+        "fitted_gravity": -9.786166520820421,
+        "ballistic_fit_rmse_m": 4.4112468027300584e-05,
+        "fk_max_error_m": 2.3663309158138506e-07,
+        "launch_vertical_velocity": 0.8101697564125061
+      },
+      {
+        "episode": 29,
+        "success": true,
+        "fitted_gravity": -9.787835224971676,
+        "ballistic_fit_rmse_m": 4.9656930493452045e-05,
+        "fk_max_error_m": 9.136020497106306e-07,
+        "launch_vertical_velocity": 0.9755627512931824
+      },
+      {
+        "episode": 30,
+        "success": true,
+        "fitted_gravity": -9.78784181259491,
+        "ballistic_fit_rmse_m": 4.967342467912289e-05,
+        "fk_max_error_m": 6.092522917731347e-07,
+        "launch_vertical_velocity": 0.9756707549095154
+      },
+      {
+        "episode": 31,
+        "success": true,
+        "fitted_gravity": -9.786499456617745,
+        "ballistic_fit_rmse_m": 4.409694837560029e-05,
+        "fk_max_error_m": 1.1517267157841926e-06,
+        "launch_vertical_velocity": 0.8269511461257935
+      },
+      {
+        "episode": 32,
+        "success": true,
+        "fitted_gravity": -9.787733502440407,
+        "ballistic_fit_rmse_m": 4.966169712575307e-05,
+        "fk_max_error_m": 1.1987646502508176e-06,
+        "launch_vertical_velocity": 0.9701531529426575
+      },
+      {
+        "episode": 33,
+        "success": true,
+        "fitted_gravity": -9.787835884880236,
+        "ballistic_fit_rmse_m": 4.965491077447157e-05,
+        "fk_max_error_m": 5.559213876663218e-07,
+        "launch_vertical_velocity": 0.9759836196899414
+      },
+      {
+        "episode": 34,
+        "success": true,
+        "fitted_gravity": -9.787843836532854,
+        "ballistic_fit_rmse_m": 4.966760299323381e-05,
+        "fk_max_error_m": 6.56788256140009e-07,
+        "launch_vertical_velocity": 0.9757909178733826
+      },
+      {
+        "episode": 35,
+        "success": true,
+        "fitted_gravity": -9.78650117996944,
+        "ballistic_fit_rmse_m": 4.4120577955046314e-05,
+        "fk_max_error_m": 1.6789854324582391e-07,
+        "launch_vertical_velocity": 0.8267887234687805
+      },
+      {
+        "episode": 36,
+        "success": true,
+        "fitted_gravity": -9.787847786159316,
+        "ballistic_fit_rmse_m": 4.965983819046613e-05,
+        "fk_max_error_m": 2.3655947881853268e-07,
+        "launch_vertical_velocity": 0.9760737419128418
+      },
+      {
+        "episode": 37,
+        "success": true,
+        "fitted_gravity": -9.787837684482014,
+        "ballistic_fit_rmse_m": 4.9655994409985194e-05,
+        "fk_max_error_m": 5.727135546087188e-07,
+        "launch_vertical_velocity": 0.9755768179893494
+      },
+      {
+        "episode": 38,
+        "success": true,
+        "fitted_gravity": -9.786423405875333,
+        "ballistic_fit_rmse_m": 4.408646169825385e-05,
+        "fk_max_error_m": 6.716557563091134e-07,
+        "launch_vertical_velocity": 0.8227198719978333
+      },
+      {
+        "episode": 39,
+        "success": true,
+        "fitted_gravity": -9.7865104645391,
+        "ballistic_fit_rmse_m": 4.4114426614786105e-05,
+        "fk_max_error_m": 1.2491870178849337e-06,
+        "launch_vertical_velocity": 0.8271469473838806
+      },
+      {
+        "episode": 40,
+        "success": true,
+        "fitted_gravity": -9.78785711985369,
+        "ballistic_fit_rmse_m": 4.9660439611047484e-05,
+        "fk_max_error_m": 1.2351693560003389e-06,
+        "launch_vertical_velocity": 0.9764484167098999
+      },
+      {
+        "episode": 41,
+        "success": true,
+        "fitted_gravity": -9.787821196592777,
+        "ballistic_fit_rmse_m": 4.9662701488775e-05,
+        "fk_max_error_m": 6.997615001785273e-07,
+        "launch_vertical_velocity": 0.9746993780136108
+      },
+      {
+        "episode": 42,
+        "success": true,
+        "fitted_gravity": -9.787867414754835,
+        "ballistic_fit_rmse_m": 4.9649231560535996e-05,
+        "fk_max_error_m": 7.856049034403367e-07,
+        "launch_vertical_velocity": 0.9772549271583557
+      },
+      {
+        "episode": 43,
+        "success": true,
+        "fitted_gravity": -9.787858454408234,
+        "ballistic_fit_rmse_m": 4.968041586074275e-05,
+        "fk_max_error_m": 6.320547885443532e-07,
+        "launch_vertical_velocity": 0.9765621423721313
+      },
+      {
+        "episode": 44,
+        "success": true,
+        "fitted_gravity": -9.78625727736432,
+        "ballistic_fit_rmse_m": 4.410541466460158e-05,
+        "fk_max_error_m": 6.919800179486989e-07,
+        "launch_vertical_velocity": 0.8145650625228882
+      },
+      {
+        "episode": 45,
+        "success": true,
+        "fitted_gravity": -9.786455345193687,
+        "ballistic_fit_rmse_m": 4.411897009723928e-05,
+        "fk_max_error_m": 8.08826437737543e-07,
+        "launch_vertical_velocity": 0.8240896463394165
+      },
+      {
+        "episode": 46,
+        "success": true,
+        "fitted_gravity": -9.786229077788905,
+        "ballistic_fit_rmse_m": 4.4112114014184176e-05,
+        "fk_max_error_m": 8.068158911399379e-07,
+        "launch_vertical_velocity": 0.8131793737411499
+      },
+      {
+        "episode": 47,
+        "success": true,
+        "fitted_gravity": -9.78783838041537,
+        "ballistic_fit_rmse_m": 4.965679597471593e-05,
+        "fk_max_error_m": 1.4450671232772258e-06,
+        "launch_vertical_velocity": 0.975666344165802
+      },
+      {
+        "episode": 48,
+        "success": true,
+        "fitted_gravity": -9.787847701009818,
+        "ballistic_fit_rmse_m": 4.9655546866982855e-05,
+        "fk_max_error_m": 1.3208331125273368e-06,
+        "launch_vertical_velocity": 0.9762786626815796
+      },
+      {
+        "episode": 49,
+        "success": true,
+        "fitted_gravity": -9.788061467147442,
+        "ballistic_fit_rmse_m": 3.897666659121706e-05,
+        "fk_max_error_m": 7.774233832961848e-07,
+        "launch_vertical_velocity": 0.8233129382133484
+      },
+      {
+        "episode": 50,
+        "success": false,
+        "fitted_gravity": -9.786302668593802,
+        "ballistic_fit_rmse_m": 4.40942914579563e-05,
+        "fk_max_error_m": 6.888790556147156e-07,
+        "launch_vertical_velocity": 0.8169652223587036
+      },
+      {
+        "episode": 51,
+        "success": true,
+        "fitted_gravity": -9.78784383653285,
+        "ballistic_fit_rmse_m": 4.96676029932362e-05,
+        "fk_max_error_m": 7.064604610489264e-07,
+        "launch_vertical_velocity": 0.9757764935493469
+      },
+      {
+        "episode": 52,
+        "success": true,
+        "fitted_gravity": -9.786493256937307,
+        "ballistic_fit_rmse_m": 4.410744327582312e-05,
+        "fk_max_error_m": 6.500010145316117e-07,
+        "launch_vertical_velocity": 0.8266063928604126
+      },
+      {
+        "episode": 53,
+        "success": true,
+        "fitted_gravity": -9.787848534492355,
+        "ballistic_fit_rmse_m": 4.9656186056253175e-05,
+        "fk_max_error_m": 7.001468425387094e-07,
+        "launch_vertical_velocity": 0.9761502742767334
+      },
+      {
+        "episode": 54,
+        "success": true,
+        "fitted_gravity": -9.787829542880543,
+        "ballistic_fit_rmse_m": 4.9666802009055964e-05,
+        "fk_max_error_m": 7.279383846519824e-07,
+        "launch_vertical_velocity": 0.9756978154182434
+      },
+      {
+        "episode": 55,
+        "success": true,
+        "fitted_gravity": -9.78784546583564,
+        "ballistic_fit_rmse_m": 4.9679491497505255e-05,
+        "fk_max_error_m": 1.3421549080581202e-06,
+        "launch_vertical_velocity": 0.9759604930877686
+      },
+      {
+        "episode": 56,
+        "success": true,
+        "fitted_gravity": -9.786514816276215,
+        "ballistic_fit_rmse_m": 4.409565462091796e-05,
+        "fk_max_error_m": 1.796082538157512e-06,
+        "launch_vertical_velocity": 0.8279106616973877
+      },
+      {
+        "episode": 57,
+        "success": true,
+        "fitted_gravity": -9.787842762339253,
+        "ballistic_fit_rmse_m": 4.967630841560142e-05,
+        "fk_max_error_m": 1.3598449119507293e-06,
+        "launch_vertical_velocity": 0.9758712649345398
+      },
+      {
+        "episode": 58,
+        "success": true,
+        "fitted_gravity": -9.787845421623407,
+        "ballistic_fit_rmse_m": 4.9684266944896845e-05,
+        "fk_max_error_m": 1.379040714996829e-06,
+        "launch_vertical_velocity": 0.9758862853050232
+      },
+      {
+        "episode": 59,
+        "success": true,
+        "fitted_gravity": -9.787850799141353,
+        "ballistic_fit_rmse_m": 4.965081254311681e-05,
+        "fk_max_error_m": 1.2906034170980578e-06,
+        "launch_vertical_velocity": 0.9764665365219116
+      },
+      {
+        "episode": 60,
+        "success": true,
+        "fitted_gravity": -9.787822568809599,
+        "ballistic_fit_rmse_m": 4.966244496985282e-05,
+        "fk_max_error_m": 1.2464018575647153e-06,
+        "launch_vertical_velocity": 0.9749398231506348
+      },
+      {
+        "episode": 61,
+        "success": true,
+        "fitted_gravity": -9.78782856857384,
+        "ballistic_fit_rmse_m": 4.9648212525239896e-05,
+        "fk_max_error_m": 1.2829202281769718e-06,
+        "launch_vertical_velocity": 0.9754214882850647
+      },
+      {
+        "episode": 62,
+        "success": true,
+        "fitted_gravity": -9.786457800147534,
+        "ballistic_fit_rmse_m": 4.4134506487958454e-05,
+        "fk_max_error_m": 1.5696423242616129e-06,
+        "launch_vertical_velocity": 0.8241480588912964
+      },
+      {
+        "episode": 63,
+        "success": true,
+        "fitted_gravity": -9.787855069715905,
+        "ballistic_fit_rmse_m": 4.967476507303982e-05,
+        "fk_max_error_m": 1.446930724617139e-06,
+        "launch_vertical_velocity": 0.9767585396766663
+      }
+    ],
+    "demo_checks": [
+      {
+        "seed": 500000,
+        "physical_checks": [
+          {
+            "episode": 0,
+            "success": true,
+            "fitted_gravity": -9.786466117886008,
+            "ballistic_fit_rmse_m": 4.4114900827450765e-05,
+            "fk_max_error_m": 1.6125268294155278e-07,
+            "launch_vertical_velocity": 0.8248677253723145
+          }
+        ],
+        "video_frames": 1060,
+        "video_seconds": 17.666666666666668,
+        "video_sha256": "1b8cfd16403296205ddd55fde683d082088a92dac4fccad267f3408eb609937c"
+      }
+    ],
+    "kobe_reference_commands_verified": true,
+    "reference_sha256": "ddee41d7efff96a20797b62295de3518b6989a9a54da3f3116620502776fb4ad",
+    "parameter_sha256": "455b6c85b568e14bc7fe734d498dc09639416de7b2fc7e5a3efdb1a0e64c3a2f"
+  },
+  "scope": "simulation only; fixed-IK grasp and retimed Kobe trajectory; no new PPO network in this stage"
+}

@@ -1,0 +1,1177 @@
+{
+  "checkpoint": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\ppo\\run_001\\best.pt",
+  "checkpoint_iteration": 30,
+  "task_config": {
+    "ball_center": [
+      0.0025,
+      -0.22,
+      0.0205
+    ],
+    "cup_center": [
+      0.0025,
+      -0.43,
+      0.0
+    ],
+    "ball_xy_half_range_m": [
+      0.015,
+      0.015
+    ],
+    "cup_xy_half_range_m": [
+      0.04,
+      0.04
+    ],
+    "action_names": [
+      "pan_offset_rad",
+      "shoulder_rad",
+      "elbow_rad",
+      "wrist_rad",
+      "swing_duration_s",
+      "release_fraction"
+    ],
+    "action_center": [
+      0.0,
+      0.35,
+      -0.65,
+      1.2,
+      0.22,
+      0.65
+    ],
+    "action_scale": [
+      0.3,
+      0.22,
+      0.28,
+      0.24,
+      0.08,
+      0.18
+    ],
+    "physics_hz": 240,
+    "control_hz": 60,
+    "episode_seconds": 8.0,
+    "policy_type": "contextual PPO-Clip, one bounded throw macro-action per full physical episode",
+    "observation": "initial ball XY and target cup XY, normalized; simulator ground truth",
+    "grasp_controller": "scripted inverse kinematics; no learned grasp or vision"
+  },
+  "split": "16 extreme corners, stress test",
+  "seed_start": null,
+  "summary": {
+    "episodes": 16,
+    "successes": 16,
+    "success_rate": 1.0,
+    "wilson_95_interval": [
+      0.8063865817272802,
+      1.0
+    ],
+    "grasp_successes": 16,
+    "intentional_throws": 16,
+    "retained_2s": 16,
+    "mean_reward": 8.454269074245438
+  },
+  "episodes": [
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.486290800494121,
+      "rim_distance_m": 0.007464142516255379,
+      "free_flight_travel_m": 0.11474113166332245,
+      "free_flight_duration_s": 0.16666666666666666,
+      "free_flight_start_s": 4.766666666666667,
+      "release_command_time_s": 4.671752596562221,
+      "final_ball": [
+        -0.04968142509460449,
+        -0.41634654998779297,
+        0.02800000086426735
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.1586492657661438,
+      "seed": null,
+      "episode_index": 0,
+      "macro_action": [
+        -0.08641622960567474,
+        0.39321765303611755,
+        -0.7014286518096924,
+        -0.26811981201171875,
+        0.5080516338348389,
+        0.04974666237831116
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.487807372339674,
+      "rim_distance_m": 0.007037845905870199,
+      "free_flight_travel_m": 0.13090597093105316,
+      "free_flight_duration_s": 0.18333333333333332,
+      "free_flight_start_s": 4.666666666666667,
+      "release_command_time_s": 4.607992065848868,
+      "final_ball": [
+        -0.011556863784790039,
+        -0.4387855529785156,
+        0.0279999990016222
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.1324920803308487,
+      "seed": null,
+      "episode_index": 1,
+      "macro_action": [
+        -0.014351846650242805,
+        -0.5320147275924683,
+        0.38552242517471313,
+        0.38755276799201965,
+        -0.4676891565322876,
+        -0.32520943880081177
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.424300653237832,
+      "rim_distance_m": 0.01767866127192974,
+      "free_flight_travel_m": 0.0919814258813858,
+      "free_flight_duration_s": 0.15,
+      "free_flight_start_s": 4.8,
+      "release_command_time_s": 4.70691135530339,
+      "final_ball": [
+        7.43865966796875e-05,
+        -0.4346441626548767,
+        0.028000006452202797
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.160038024187088,
+      "seed": null,
+      "episode_index": 2,
+      "macro_action": [
+        -0.5697355270385742,
+        0.4884515702724457,
+        -0.5447067022323608,
+        -0.6248095035552979,
+        0.8043586611747742,
+        0.43148714303970337
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.494097229135328,
+      "rim_distance_m": 0.004893012344837189,
+      "free_flight_travel_m": 0.09614168852567673,
+      "free_flight_duration_s": 0.15,
+      "free_flight_start_s": 4.733333333333333,
+      "release_command_time_s": 4.659088574000931,
+      "final_ball": [
+        0.04826664924621582,
+        -0.3445923328399658,
+        0.0279999990016222
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.13239681720733643,
+      "seed": null,
+      "episode_index": 3,
+      "macro_action": [
+        -0.5679048299789429,
+        -0.36065709590911865,
+        0.4898822009563446,
+        -0.14566655457019806,
+        0.20527535676956177,
+        0.12722671031951904
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.484197495649319,
+      "rim_distance_m": 0.008015879429876804,
+      "free_flight_travel_m": 0.11703195422887802,
+      "free_flight_duration_s": 0.15,
+      "free_flight_start_s": 4.783333333333333,
+      "release_command_time_s": 4.691885016115076,
+      "final_ball": [
+        0.002082228660583496,
+        -0.43180179595947266,
+        0.0279999952763319
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.15341269969940186,
+      "seed": null,
+      "episode_index": 4,
+      "macro_action": [
+        -0.08756063133478165,
+        0.6339297294616699,
+        -0.8419314026832581,
+        -0.45891061425209045,
+        0.7259220480918884,
+        0.22250430285930634
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.49597546327028,
+      "rim_distance_m": 0.004039281513541937,
+      "free_flight_travel_m": 0.09654171764850616,
+      "free_flight_duration_s": 0.11666666666666667,
+      "free_flight_start_s": 4.716666666666667,
+      "release_command_time_s": 4.632597802376116,
+      "final_ball": [
+        -0.08136016130447388,
+        -0.4233502149581909,
+        0.028000006452202797
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.1310613751411438,
+      "seed": null,
+      "episode_index": 5,
+      "macro_action": [
+        -0.014115539379417896,
+        -0.2180420458316803,
+        -0.03400888293981552,
+        0.16497069597244263,
+        -0.08966905623674393,
+        -0.14981967210769653
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.440230044310303,
+      "rim_distance_m": 0.01567670702934265,
+      "free_flight_travel_m": 0.14004231989383698,
+      "free_flight_duration_s": 0.18333333333333332,
+      "free_flight_start_s": 4.766666666666667,
+      "release_command_time_s": 4.715712224020898,
+      "final_ball": [
+        -0.008579432964324951,
+        -0.4496448040008545,
+        0.028000006452202797
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.1587834358215332,
+      "seed": null,
+      "episode_index": 6,
+      "macro_action": [
+        -0.5208098888397217,
+        0.672468900680542,
+        -0.7354681491851807,
+        -0.7058334350585938,
+        0.87645024061203,
+        0.519654393196106
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.428645482501405,
+      "rim_distance_m": 0.017154209315776825,
+      "free_flight_travel_m": 0.10486110299825668,
+      "free_flight_duration_s": 0.15,
+      "free_flight_start_s": 4.733333333333333,
+      "release_command_time_s": 4.6860221853464665,
+      "final_ball": [
+        0.08398818969726562,
+        -0.3537170886993408,
+        0.0279999952763319
+      ],
+      "ball_start_xyz": [
+        -0.012500000186264515,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.14774322509765625,
+      "seed": null,
+      "episode_index": 7,
+      "macro_action": [
+        -0.5742257833480835,
+        -0.012433020398020744,
+        0.11857772618532181,
+        -0.37384888529777527,
+        0.5462721586227417,
+        0.3079243004322052
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.49492499783865,
+      "rim_distance_m": 0.004536505322903395,
+      "free_flight_travel_m": 0.12397470325231552,
+      "free_flight_duration_s": 0.15,
+      "free_flight_start_s": 4.733333333333333,
+      "release_command_time_s": 4.643869737292959,
+      "final_ball": [
+        -0.03852200508117676,
+        -0.41499996185302734,
+        0.02800000086426735
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.14439250528812408,
+      "seed": null,
+      "episode_index": 8,
+      "macro_action": [
+        0.33972683548927307,
+        0.4188857078552246,
+        -0.7718309164047241,
+        -0.008963290601968765,
+        0.1650606095790863,
+        -0.18375390768051147
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.447498305622478,
+      "rim_distance_m": 0.014678983949124813,
+      "free_flight_travel_m": 0.12610284984111786,
+      "free_flight_duration_s": 0.15,
+      "free_flight_start_s": 4.666666666666667,
+      "release_command_time_s": 4.591939304405245,
+      "final_ball": [
+        -0.04756426811218262,
+        -0.3359496593475342,
+        0.0280000027269125
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.12341929227113724,
+      "seed": null,
+      "episode_index": 9,
+      "macro_action": [
+        0.40806761384010315,
+        -0.47006911039352417,
+        0.17648787796497345,
+        0.5716143846511841,
+        -0.6896237134933472,
+        -0.512320876121521
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.444976740612482,
+      "rim_distance_m": 0.015032199211418629,
+      "free_flight_travel_m": 0.09686383605003357,
+      "free_flight_duration_s": 0.15,
+      "free_flight_start_s": 4.783333333333333,
+      "release_command_time_s": 4.690461620620591,
+      "final_ball": [
+        0.058759450912475586,
+        -0.41720330715179443,
+        0.02799999713897705
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.1569642871618271,
+      "seed": null,
+      "episode_index": 10,
+      "macro_action": [
+        -0.2312188744544983,
+        0.5691871643066406,
+        -0.7158595323562622,
+        -0.4832504391670227,
+        0.6827812790870667,
+        0.24188748002052307
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.405656665030168,
+      "rim_distance_m": 0.019783737137913704,
+      "free_flight_travel_m": 0.07213144749403,
+      "free_flight_duration_s": 0.23333333333333334,
+      "free_flight_start_s": 4.783333333333333,
+      "release_command_time_s": 4.627048087915443,
+      "final_ball": [
+        -0.012498021125793457,
+        -0.3906559944152832,
+        0.028000008314847946
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.23499999940395355,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.16941657662391663,
+      "seed": null,
+      "episode_index": 11,
+      "macro_action": [
+        -0.1778475046157837,
+        -0.3418786823749542,
+        0.3573319911956787,
+        0.14607103168964386,
+        -0.21012847125530243,
+        -0.13739845156669617
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.44705585111352,
+      "rim_distance_m": 0.014741540886461735,
+      "free_flight_travel_m": 0.11369671672582626,
+      "free_flight_duration_s": 0.13333333333333333,
+      "free_flight_start_s": 4.766666666666667,
+      "release_command_time_s": 4.668890779535629,
+      "final_ball": [
+        -0.007126808166503906,
+        -0.42415285110473633,
+        0.02799999713897705
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.13553211092948914,
+      "seed": null,
+      "episode_index": 12,
+      "macro_action": [
+        0.3016282916069031,
+        0.6403120756149292,
+        -0.8781311511993408,
+        -0.23697255551815033,
+        0.497901052236557,
+        -1.607462763786316e-06
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.314527583584972,
+      "rim_distance_m": 0.028076831251382828,
+      "free_flight_travel_m": 0.08697913587093353,
+      "free_flight_duration_s": 0.13333333333333333,
+      "free_flight_start_s": 4.733333333333333,
+      "release_command_time_s": 4.607058330707216,
+      "final_ball": [
+        0.004069328308105469,
+        -0.3540647029876709,
+        0.0279999952763319
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        -0.03750000149011612,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.12557630240917206,
+      "seed": null,
+      "episode_index": 13,
+      "macro_action": [
+        0.43540582060813904,
+        -0.15250544250011444,
+        -0.23810860514640808,
+        0.4092101454734802,
+        -0.4490292966365814,
+        -0.38003724813461304
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.48037414244591,
+      "rim_distance_m": 0.008937409147620201,
+      "free_flight_travel_m": 0.12732446193695068,
+      "free_flight_duration_s": 0.16666666666666666,
+      "free_flight_start_s": 4.783333333333333,
+      "release_command_time_s": 4.704217011265194,
+      "final_ball": [
+        0.09596037864685059,
+        -0.48315656185150146,
+        0.027999993413686752
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.4699999988079071,
+        0.0
+      ],
+      "max_ball_height_m": 0.1575934737920761,
+      "seed": null,
+      "episode_index": 14,
+      "macro_action": [
+        -0.21146845817565918,
+        0.7297578454017639,
+        -0.8427969813346863,
+        -0.6059554815292358,
+        0.8134758472442627,
+        0.36863717436790466
+      ]
+    },
+    {
+      "success": true,
+      "grasp_success": true,
+      "retained_2s": true,
+      "intentional_throw": true,
+      "reward": 8.491746360740574,
+      "rim_distance_m": 0.0057876077480614185,
+      "free_flight_travel_m": 0.09098043292760849,
+      "free_flight_duration_s": 0.11666666666666667,
+      "free_flight_start_s": 4.733333333333333,
+      "release_command_time_s": 4.657668469526924,
+      "final_ball": [
+        0.06857800483703613,
+        -0.438723087310791,
+        0.02799995057284832
+      ],
+      "ball_start_xyz": [
+        0.017500000074505806,
+        -0.20499999821186066,
+        0.0205
+      ],
+      "cup_xyz": [
+        0.042500000447034836,
+        -0.38999998569488525,
+        0.0
+      ],
+      "max_ball_height_m": 0.13839511573314667,
+      "seed": null,
+      "episode_index": 15,
+      "macro_action": [
+        -0.18205976486206055,
+        0.047209203243255615,
+        -0.08419564366340637,
+        -0.12008044868707657,
+        0.22494088113307953,
+        0.06936514377593994
+      ]
+    }
+  ],
+  "wall_seconds": 52.90700000000652,
+  "fixed_parameter_baseline": {
+    "summary": {
+      "episodes": 16,
+      "successes": 3,
+      "success_rate": 0.1875,
+      "wilson_95_interval": [
+        0.06591478773586765,
+        0.4300935986845823
+      ],
+      "grasp_successes": 16,
+      "intentional_throws": 7,
+      "retained_2s": 8,
+      "mean_reward": 3.9450277047018316
+    },
+    "episodes": [
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": false,
+        "reward": 4.636217412907842,
+        "rim_distance_m": 0.04032563045620918,
+        "free_flight_travel_m": 0.04659648612141609,
+        "free_flight_duration_s": 0.13333333333333333,
+        "free_flight_start_s": 4.8,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.05170154571533203,
+          -0.4167492389678955,
+          0.0280000027269125
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.1323951929807663,
+        "seed": null,
+        "episode_index": 0
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": false,
+        "reward": 1.5778629468731076,
+        "rim_distance_m": 0.10028301179409027,
+        "free_flight_travel_m": 0.01881726272404194,
+        "free_flight_duration_s": 0.05,
+        "free_flight_start_s": 4.766666666666667,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          1.0877580642700195,
+          0.6517917513847351,
+          -10.234122276306152
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.105310820043087,
+        "seed": null,
+        "episode_index": 1
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": true,
+        "reward": 2.0411584996823824,
+        "rim_distance_m": 0.10289917886257172,
+        "free_flight_travel_m": 0.07845805585384369,
+        "free_flight_duration_s": 0.11666666666666667,
+        "free_flight_start_s": 4.683333333333334,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -1.447147250175476,
+          -0.32410281896591187,
+          -18.19548988342285
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.1322639286518097,
+        "seed": null,
+        "episode_index": 2
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": false,
+        "reward": 1.9995535417988308,
+        "rim_distance_m": 0.07495404779911041,
+        "free_flight_travel_m": 0.042694129049777985,
+        "free_flight_duration_s": 0.1,
+        "free_flight_start_s": 4.883333333333334,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.47351503372192383,
+          -2.051283836364746,
+          -25.39546012878418
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.1323951929807663,
+        "seed": null,
+        "episode_index": 3
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": false,
+        "reward": 4.604138527120629,
+        "rim_distance_m": 0.042267464101314545,
+        "free_flight_travel_m": 0.02197795920073986,
+        "free_flight_duration_s": 0.08333333333333333,
+        "free_flight_start_s": 4.783333333333333,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.08637487888336182,
+          -0.444272518157959,
+          0.027999956160783768
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.13079388439655304,
+        "seed": null,
+        "episode_index": 4
+      },
+      {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "reward": 8.485240875823397,
+        "rim_distance_m": 0.007745714858174324,
+        "free_flight_travel_m": 0.09374634921550751,
+        "free_flight_duration_s": 0.11666666666666667,
+        "free_flight_start_s": 4.733333333333333,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.08451205492019653,
+          -0.3613673448562622,
+          0.028000006452202797
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.130862757563591,
+        "seed": null,
+        "episode_index": 5
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": true,
+        "reward": 2.0025433214340187,
+        "rim_distance_m": 0.10577280819416046,
+        "free_flight_travel_m": 0.07820979505777359,
+        "free_flight_duration_s": 0.1,
+        "free_flight_start_s": 4.733333333333333,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -1.3033695220947266,
+          -1.5982012748718262,
+          -19.309558868408203
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.13079027831554413,
+        "seed": null,
+        "episode_index": 6
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": true,
+        "reward": 2.3353379653697797,
+        "rim_distance_m": 0.08409420400857925,
+        "free_flight_travel_m": 0.06733115762472153,
+        "free_flight_duration_s": 0.11666666666666667,
+        "free_flight_start_s": 4.816666666666666,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.6553955078125,
+          -2.4315314292907715,
+          -29.387435913085938
+        ],
+        "ball_start_xyz": [
+          -0.012500000186264515,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.13079388439655304,
+        "seed": null,
+        "episode_index": 7
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": true,
+        "reward": 2.168059677900988,
+        "rim_distance_m": 0.09424357861280441,
+        "free_flight_travel_m": 0.06670337915420532,
+        "free_flight_duration_s": 0.1,
+        "free_flight_start_s": 4.683333333333334,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          0.8730164766311646,
+          -0.4368011951446533,
+          -4.306140422821045
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.13290666043758392,
+        "seed": null,
+        "episode_index": 8
+      },
+      {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "reward": 8.062301582731063,
+        "rim_distance_m": 0.04472801461815834,
+        "free_flight_travel_m": 0.08003824204206467,
+        "free_flight_duration_s": 0.11666666666666667,
+        "free_flight_start_s": 4.683333333333334,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.08795344829559326,
+          -0.3683375120162964,
+          0.028000008314847946
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.13289587199687958,
+        "seed": null,
+        "episode_index": 9
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": false,
+        "reward": 4.699664032298529,
+        "rim_distance_m": 0.036304328590631485,
+        "free_flight_travel_m": 0.055606089532375336,
+        "free_flight_duration_s": 0.13333333333333333,
+        "free_flight_start_s": 4.8,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          0.03235912322998047,
+          -0.5240599513053894,
+          0.02800000086426735
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.13295361399650574,
+        "seed": null,
+        "episode_index": 10
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": false,
+        "reward": 1.5781106275337713,
+        "rim_distance_m": 0.10026570409536362,
+        "free_flight_travel_m": 0.009823602624237537,
+        "free_flight_duration_s": 0.05,
+        "free_flight_start_s": 4.766666666666667,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          0.5537201166152954,
+          0.8067772388458252,
+          -9.029794692993164
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.23499999940395355,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.10559733957052231,
+        "seed": null,
+        "episode_index": 11
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": false,
+        "intentional_throw": false,
+        "reward": 1.588753674871406,
+        "rim_distance_m": 0.09952610731124878,
+        "free_flight_travel_m": 0.04557223990559578,
+        "free_flight_duration_s": 0.15,
+        "free_flight_start_s": 4.8,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          0.8926031589508057,
+          -0.5440824031829834,
+          -5.103375434875488
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.1289602816104889,
+        "seed": null,
+        "episode_index": 12
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": false,
+        "reward": 4.380277754891621,
+        "rim_distance_m": 0.05480862781405449,
+        "free_flight_travel_m": 0.03202054649591446,
+        "free_flight_duration_s": 0.05,
+        "free_flight_start_s": 4.733333333333333,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.008552074432373047,
+          -0.4367985725402832,
+          0.02799999713897705
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          -0.03750000149011612,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.12898357212543488,
+        "seed": null,
+        "episode_index": 13
+      },
+      {
+        "success": false,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": false,
+        "reward": 4.5972676198266385,
+        "rim_distance_m": 0.04267677664756775,
+        "free_flight_travel_m": 0.05676225945353508,
+        "free_flight_duration_s": 0.16666666666666666,
+        "free_flight_start_s": 4.783333333333333,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          -0.0024237632751464844,
+          -0.5017635226249695,
+          0.028000004589557648
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.4699999988079071,
+          0.0
+        ],
+        "max_ball_height_m": 0.12897883355617523,
+        "seed": null,
+        "episode_index": 14
+      },
+      {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "reward": 8.363955214165301,
+        "rim_distance_m": 0.02388758212327957,
+        "free_flight_travel_m": 0.08002504706382751,
+        "free_flight_duration_s": 0.1,
+        "free_flight_start_s": 4.733333333333333,
+        "release_command_time_s": 4.643,
+        "final_ball": [
+          0.002754688262939453,
+          -0.35196518898010254,
+          0.028000004589557648
+        ],
+        "ball_start_xyz": [
+          0.017500000074505806,
+          -0.20499999821186066,
+          0.0205
+        ],
+        "cup_xyz": [
+          0.042500000447034836,
+          -0.38999998569488525,
+          0.0
+        ],
+        "max_ball_height_m": 0.1289602816104889,
+        "seed": null,
+        "episode_index": 15
+      }
+    ]
+  }
+}

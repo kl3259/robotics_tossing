@@ -1,0 +1,12 @@
+# PyTorch must first be installed from the cu128 index.
+torch==2.7.0
+torchvision==0.22.0
+isaacsim[all,extscache]==5.1.0
+isaaclab==2.3.0
+numpy==1.26.0
+warp-lang==1.9.1
+setuptools<81
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+h5py==3.16.0
+scipy==1.15.3

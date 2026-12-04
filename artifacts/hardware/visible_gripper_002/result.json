@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-11-30T21:55:04.491280+00:00",
+  "operation": "visible_empty_gripper_check",
+  "completed": false,
+  "full_throw_completed": false,
+  "max_tracking_error_deg": 0.0,
+  "error": "RuntimeError: Gripper pose changed",
+  "final_torque": {
+    "shoulder_pan": 0,
+    "shoulder_lift": 0,
+    "elbow_flex": 0,
+    "wrist_flex": 0,
+    "wrist_roll": 0,
+    "gripper": 0
+  }
+}

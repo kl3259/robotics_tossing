@@ -1,0 +1,5 @@
+# Python 3.12. LeRobot revision recorded in hardware-environment.json.
+lerobot[feetech,hardware] @ git+https://github.com/huggingface/lerobot.git@71a11efe77f55e61f3ab2ce45b40da8cf626afa9
+numpy>=2.0,<2.3
+opencv-python-headless>=4.9,<4.14
+scipy>=1.13,<2

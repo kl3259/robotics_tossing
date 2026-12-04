@@ -1,0 +1,86 @@
+[
+  {
+    "seed": 500000,
+    "stage": "pretrain",
+    "rmse_deg": [
+      3.02834153175354
+    ],
+    "peak_deg": [
+      10.262493133544922
+    ],
+    "mean_rmse_deg": 3.02834153175354,
+    "mean_reward": 0.7390250563621521,
+    "success_count": 1,
+    "episodes": 1
+  },
+  {
+    "seed": 500000,
+    "stage": "finetune",
+    "rmse_deg": [
+      1.0822991132736206
+    ],
+    "peak_deg": [
+      2.920820951461792
+    ],
+    "mean_rmse_deg": 1.0822991132736206,
+    "mean_reward": 1.101196050643921,
+    "success_count": 1,
+    "episodes": 1
+  },
+  {
+    "seed": 500001,
+    "stage": "pretrain",
+    "rmse_deg": [
+      2.9325106143951416
+    ],
+    "peak_deg": [
+      9.675789833068848
+    ],
+    "mean_rmse_deg": 2.9325106143951416,
+    "mean_reward": 0.7476874589920044,
+    "success_count": 1,
+    "episodes": 1
+  },
+  {
+    "seed": 500001,
+    "stage": "finetune",
+    "rmse_deg": [
+      1.0187208652496338
+    ],
+    "peak_deg": [
+      2.7855217456817627
+    ],
+    "mean_rmse_deg": 1.0187208652496338,
+    "mean_reward": 1.111269474029541,
+    "success_count": 1,
+    "episodes": 1
+  },
+  {
+    "seed": 500002,
+    "stage": "pretrain",
+    "rmse_deg": [
+      2.9534049034118652
+    ],
+    "peak_deg": [
+      9.985437393188477
+    ],
+    "mean_rmse_deg": 2.9534049034118652,
+    "mean_reward": 0.7510548233985901,
+    "success_count": 1,
+    "episodes": 1
+  },
+  {
+    "seed": 500002,
+    "stage": "finetune",
+    "rmse_deg": [
+      1.0604969263076782
+    ],
+    "peak_deg": [
+      2.862074375152588
+    ],
+    "mean_rmse_deg": 1.0604969263076782,
+    "mean_reward": 1.1050163507461548,
+    "success_count": 1,
+    "episodes": 1
+  }
+]

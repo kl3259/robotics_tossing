@@ -1,0 +1,14 @@
+.venv*/
+work/
+third_party/
+assets/robots/*.usd
+__pycache__/
+*.pyc
+logs/
+
+# macOS metadata and local secrets
+.DS_Store
+._*
+.env
+.env.*
+!.env.example

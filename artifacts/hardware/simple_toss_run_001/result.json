@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-11-30T21:36:29.762614+00:00",
+  "completed": false,
+  "empty_gripper": true,
+  "physical_ball_thrown": false,
+  "port": "COM3",
+  "usb_serial": "5A68012990",
+  "max_tracking_error_deg": 2.900390625,
+  "rows": 41,
+  "before": {
+    "positions_raw": {
+      "shoulder_pan": 2056,
+      "shoulder_lift": 1007,
+      "elbow_flex": 2885,
+      "wrist_flex": 2273,
+      "wrist_roll": 1907,
+      "gripper": 2039
+    },
+    "Status": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    },
+    "Present_Temperature": {
+      "shoulder_pan": 31,
+      "shoulder_lift": 30,
+      "elbow_flex": 31,
+      "wrist_flex": 32,
+      "wrist_roll": 32,
+      "gripper": 33
+    },
+    "Present_Load": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    }
+  },
+  "error": "RuntimeError: Next goal too far from measured position",
+  "end_state": "holding_position_torque_on_needs_onsite_attention"
+}

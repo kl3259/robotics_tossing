@@ -1,0 +1,62 @@
+{
+  "source_url": "https://github.com/LeCAR-Lab/ASAP/blob/df5320cc47dd8cad97961bdfabfe402dd62ad999/humanoidverse/data/motions/raw_tairantestbed_smpl/video_Kobe_level1_amass.npz",
+  "source_sha256": "63e708d3ddcc5ebb7b923711a5a30ffb8ddc2aa7150435a2b76a153f808b89ad",
+  "upstream_commit": "df5320cc47dd8cad97961bdfabfe402dd62ad999",
+  "fixed_mounting_heading_deg": 119.99999999999997,
+  "source_frames_total": 125,
+  "source_fps": 30,
+  "selected_frames_inclusive": [
+    77,
+    95
+  ],
+  "output_seconds": 4.0,
+  "control_hz": 60,
+  "body_part": "right arm, relative to torso; root/legs/left arm omitted",
+  "method": "bounded weighted bone-direction least squares, joint continuity and table clearance; temporal smoothing",
+  "morphology_angle_error_deg_mean": [
+    9.132994782629115,
+    15.985278032964372,
+    12.432364872197455
+  ],
+  "morphology_angle_error_deg_max": [
+    22.17151405090352,
+    39.1953550690896,
+    20.841651540157965
+  ],
+  "peak_reference_velocity_rad_s": [
+    0.6954998475516394,
+    1.2890204710388087,
+    1.0919705092195378,
+    1.0086043304290433,
+    2.2844206060408947,
+    0.0
+  ],
+  "joint_ranges_rad": [
+    [
+      1.356269777751685,
+      1.8398438320246857
+    ],
+    [
+      -1.661089334658346,
+      -0.7778162677563515
+    ],
+    [
+      -1.155260831585361,
+      0.46900920121512746
+    ],
+    [
+      -0.04218585235657918,
+      0.6384162777337639
+    ],
+    [
+      -1.2437880604826739,
+      1.2768668484014887
+    ],
+    [
+      0.35000000000000003,
+      0.35000000000000003
+    ]
+  ],
+  "physical_ball_release": false,
+  "limitations": "Pose tracking only. No ball, hoop, jump, or real-robot dynamics. Human wrist motion has reduced fidelity on this fixed-base arm."
+}

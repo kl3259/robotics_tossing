@@ -1,0 +1,26 @@
+{
+  "episodes": [
+    {
+      "seed": 2000,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.11813778879713219,
+        "free_flight_duration_s": 0.15,
+        "free_flight_start_s": 4.716666666666655,
+        "final_ball": [
+          -0.05012469366192818,
+          -0.41332530975341797,
+          0.028000008314847946
+        ],
+        "min_target_xy_distance_m": 0.01820488904207912,
+        "max_ball_height_m": 0.13763298094272614,
+        "release_command_time_s": 4.649999999999989
+      }
+    }
+  ],
+  "successes": 1,
+  "total": 1
+}

@@ -1,0 +1,13 @@
+{
+  "finite_state": true,
+  "free_flight_velocity_samples": 12,
+  "mean_measured_vertical_acceleration_m_s2": -9.799997881054878,
+  "expected_gravity_m_s2": -9.81,
+  "negative_controls": [
+    "contact throughout",
+    "ball outside cup",
+    "no stable lift"
+  ],
+  "passed": true,
+  "note": "Contact forces and velocity differences independently verify actual ballistic motion."
+}

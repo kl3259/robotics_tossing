@@ -1,0 +1,206 @@
+{
+  "episodes": [
+    {
+      "seed": 2000,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.11813778879713219,
+        "free_flight_duration_s": 0.15,
+        "free_flight_start_s": 4.716666666666655,
+        "final_ball": [
+          -0.05012469366192818,
+          -0.41332530975341797,
+          0.028000008314847946
+        ],
+        "min_target_xy_distance_m": 0.01820488904207912,
+        "max_ball_height_m": 0.13763298094272614,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2001,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.12951586188148845,
+        "free_flight_duration_s": 0.16666666666666666,
+        "free_flight_start_s": 4.699999999999989,
+        "final_ball": [
+          -0.0041350009851157665,
+          -0.37524253129959106,
+          0.02800000086426735
+        ],
+        "min_target_xy_distance_m": 0.01666970756264064,
+        "max_ball_height_m": 0.13423286378383636,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2002,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.13017253241506893,
+        "free_flight_duration_s": 0.16666666666666666,
+        "free_flight_start_s": 4.699999999999989,
+        "final_ball": [
+          -0.05079834535717964,
+          -0.4160509705543518,
+          0.028000006452202797
+        ],
+        "min_target_xy_distance_m": 0.015421146706094771,
+        "max_ball_height_m": 0.13699455559253693,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2003,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.11803989406025073,
+        "free_flight_duration_s": 0.15,
+        "free_flight_start_s": 4.716666666666655,
+        "final_ball": [
+          -0.04758376255631447,
+          -0.40719106793403625,
+          0.028000008314847946
+        ],
+        "min_target_xy_distance_m": 0.01804953080508932,
+        "max_ball_height_m": 0.13772453367710114,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2004,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.11807076696047883,
+        "free_flight_duration_s": 0.15,
+        "free_flight_start_s": 4.716666666666655,
+        "final_ball": [
+          -0.048892825841903687,
+          -0.4103529453277588,
+          0.028000006452202797
+        ],
+        "min_target_xy_distance_m": 0.019775762331350432,
+        "max_ball_height_m": 0.1376228779554367,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2005,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.1293763585514107,
+        "free_flight_duration_s": 0.16666666666666666,
+        "free_flight_start_s": 4.699999999999989,
+        "final_ball": [
+          -0.05203267186880112,
+          -0.4222480356693268,
+          0.028000006452202797
+        ],
+        "min_target_xy_distance_m": 0.014957981990825606,
+        "max_ball_height_m": 0.13325025141239166,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2006,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.13017035986195674,
+        "free_flight_duration_s": 0.16666666666666666,
+        "free_flight_start_s": 4.699999999999989,
+        "final_ball": [
+          -0.0509771965444088,
+          -0.41692835092544556,
+          0.028000008314847946
+        ],
+        "min_target_xy_distance_m": 0.015270981384205622,
+        "max_ball_height_m": 0.13699153065681458,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2007,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.14501301427762608,
+        "free_flight_duration_s": 0.18333333333333332,
+        "free_flight_start_s": 4.683333333333322,
+        "final_ball": [
+          -0.044976916164159775,
+          -0.45794185996055603,
+          0.028000006452202797
+        ],
+        "min_target_xy_distance_m": 0.015578500173515827,
+        "max_ball_height_m": 0.1326478272676468,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2008,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.12999521584035995,
+        "free_flight_duration_s": 0.16666666666666666,
+        "free_flight_start_s": 4.699999999999989,
+        "final_ball": [
+          -0.04797402024269104,
+          -0.40815213322639465,
+          0.028000008314847946
+        ],
+        "min_target_xy_distance_m": 0.015934611890172982,
+        "max_ball_height_m": 0.13697955012321472,
+        "release_command_time_s": 4.649999999999989
+      }
+    },
+    {
+      "seed": 2009,
+      "metrics": {
+        "success": true,
+        "grasp_success": true,
+        "retained_2s": true,
+        "intentional_throw": true,
+        "free_flight_travel_m": 0.11796563746744561,
+        "free_flight_duration_s": 0.15,
+        "free_flight_start_s": 4.716666666666655,
+        "final_ball": [
+          -0.04790695756673813,
+          -0.40800318121910095,
+          0.028000008314847946
+        ],
+        "min_target_xy_distance_m": 0.019263147621339367,
+        "max_ball_height_m": 0.1376984864473343,
+        "release_command_time_s": 4.649999999999989
+      }
+    }
+  ],
+  "successes": 10,
+  "total": 10
+}

@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "grasp_success": true,
+  "retained_2s": true,
+  "intentional_throw": true,
+  "reward": 8.494697515630607,
+  "rim_distance_m": 0.004637195263057947,
+  "free_flight_travel_m": 0.10868814587593079,
+  "free_flight_duration_s": 0.13333333333333333,
+  "free_flight_start_s": 4.766666666666667,
+  "release_command_time_s": 4.679020729371472,
+  "final_ball": [
+    -0.06380067020654678,
+    -0.47929680347442627,
+    0.028000004589557648
+  ],
+  "ball_start_xyz": [
+    -0.011102653108537197,
+    -0.20572999119758606,
+    0.0205
+  ],
+  "cup_xyz": [
+    -0.027398407459259033,
+    -0.4379218816757202,
+    0.0
+  ],
+  "max_ball_height_m": 0.1506676971912384,
+  "seed": 50201,
+  "checkpoint": "C:\\Users\\jiayu\\Desktop\\courses\\robotics\\mambaback-sim\\artifacts\\ppo\\run_001\\best.pt",
+  "checkpoint_iteration": 30,
+  "macro_action": [
+    -0.1217493787407875,
+    0.40772566199302673,
+    -0.6652562618255615,
+    -0.3099198341369629,
+    0.5638324022293091,
+    0.14043501019477844
+  ],
+  "throw_parameters": [
+    -0.03652481362223625,
+    0.43969964563846586,
+    -0.8362717533111572,
+    1.125619239807129,
+    0.26510659217834476,
+    0.6752783018350601
+  ],
+  "replay_source": null,
+  "video": "ppo_seed_50201.mp4",
+  "trajectory": "ppo_seed_50201.npz",
+  "free_flight_median_az_m_s2": -9.79743766784668,
+  "gravity_check_passed": true,
+  "finite_states": true
+}

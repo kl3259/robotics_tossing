@@ -1,0 +1,20 @@
+{
+  "telemetry_cycle_completed": true,
+  "user_visual_confirmation": "watched_entire_cycle_no_visible_arm_motion",
+  "empty_gripper": true,
+  "physical_ball_thrown": false,
+  "duration_s": 20.00403589999769,
+  "max_tracking_error_deg": 0.966796875,
+  "actual_joint_excursion_deg": {
+    "shoulder_pan": 0.088,
+    "shoulder_lift": 11.865,
+    "elbow_flex": 0.088,
+    "wrist_flex": 9.668,
+    "wrist_roll": 0.0,
+    "gripper": 0.0
+  },
+  "all_torque_off_verified": true,
+  "elbow_loaded_motion_unresolved": true,
+  "physical_motion_verified": false,
+  "diagnosis": "Telemetry and user observation disagree; automatic arm motion paused pending manual joint mapping and transmission checks."
+}

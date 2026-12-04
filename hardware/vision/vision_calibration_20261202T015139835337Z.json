@@ -1,0 +1,166 @@
+{
+  "created_utc": "2026-12-01T23:38:31.946545+00:00",
+  "camera": 0,
+  "width": 640,
+  "height": 480,
+  "color": "orange",
+  "grip_closed_raw": 2409,
+  "calibration": {
+    "shoulder_pan": {
+      "id": 1,
+      "drive_mode": 0,
+      "homing_offset": -1904,
+      "range_min": 766,
+      "range_max": 3234
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "drive_mode": 0,
+      "homing_offset": -1081,
+      "range_min": 906,
+      "range_max": 3244
+    },
+    "elbow_flex": {
+      "id": 3,
+      "drive_mode": 0,
+      "homing_offset": 1570,
+      "range_min": 1119,
+      "range_max": 3086
+    },
+    "wrist_flex": {
+      "id": 4,
+      "drive_mode": 0,
+      "homing_offset": 1016,
+      "range_min": 807,
+      "range_max": 3256
+    },
+    "wrist_roll": {
+      "id": 5,
+      "drive_mode": 0,
+      "homing_offset": 1528,
+      "range_min": 0,
+      "range_max": 4095
+    },
+    "gripper": {
+      "id": 6,
+      "drive_mode": 0,
+      "homing_offset": 1896,
+      "range_min": 2024,
+      "range_max": 3442
+    }
+  },
+  "mapping": {
+    "sign": {
+      "shoulder_pan": 1,
+      "shoulder_lift": 1,
+      "elbow_flex": 1,
+      "wrist_flex": 1,
+      "wrist_roll": 1
+    },
+    "offset_deg": {
+      "shoulder_pan": 0.0,
+      "shoulder_lift": 0.0,
+      "elbow_flex": 0.0,
+      "wrist_flex": 0.0,
+      "wrist_roll": 0.0
+    }
+  },
+  "references": {
+    "hover": {
+      "pixel": [
+        300.3828392369294,
+        226.82435029981724
+      ],
+      "radius_px": 113.74189814646682,
+      "offset_m": [
+        -0.016196196762566416,
+        -0.021986848321067065
+      ],
+      "jacobian": [
+        [
+          -817.6990502273309,
+          -4159.149935022326
+        ],
+        [
+          3867.6519375791136,
+          -404.9336152325746
+        ]
+      ],
+      "height_m": 0.08,
+      "step_m": 0.015
+    },
+    "search": {
+      "pixel": [
+        294.29158750514523,
+        241.00780277188034
+      ],
+      "radius_px": 98.58650152832006,
+      "offset_m": [
+        -0.027631838248374018,
+        -0.018200527966490167
+      ],
+      "jacobian": [
+        [
+          -900.2023196261064,
+          -3497.4790523498664
+        ],
+        [
+          4200.320503954516,
+          -339.721624666556
+        ]
+      ],
+      "height_m": 0.1,
+      "step_m": 0.03
+    }
+  },
+  "grasp": {
+    "created_utc": "2026-12-02T00:20:42.673293+00:00",
+    "offset_m": [
+      -0.017320992899583602,
+      -0.0039056318391117247
+    ],
+    "depth_m": 0.023592094220747043,
+    "ball_estimate": [
+      0.060814440573123504,
+      -0.17482727634326503
+    ],
+    "tip": [
+      0.05971410493640305,
+      -0.15710553781182654,
+      0.044092094220747044
+    ],
+    "tilt_deg": 5.536613263004869
+  },
+  "cup": {
+    "kind": "cup",
+    "created_utc": "2026-12-02T01:51:39.835164+00:00",
+    "cup_color": "red",
+    "pixel": [
+      319.603164638465,
+      240.04062842057817
+    ],
+    "radius_px": 57.4088892206335,
+    "offset_m": [
+      0.14310976110821744,
+      -0.002087919799169918
+    ],
+    "jacobian": [
+      [
+        143.21493473941587,
+        -3539.186473715604
+      ],
+      [
+        3505.2982572613587,
+        -64.36509711718088
+      ]
+    ],
+    "tip_z": 0.22,
+    "pitch_rad": 1.0471975511965976,
+    "seed": "cup",
+    "step_m": 0.02,
+    "reference_xy": [
+      0.02079089917242527,
+      -0.4730745002627373
+    ]
+  }
+}

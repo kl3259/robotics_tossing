@@ -1,0 +1,540 @@
+{
+  "passed": true,
+  "test_success_count": 63,
+  "test_attempts": 64,
+  "test_checks": [
+    {
+      "episode": 0,
+      "success": true,
+      "fitted_gravity": -9.787849947646432,
+      "ballistic_fit_rmse_m": 4.967624090242141e-05,
+      "fk_max_error_m": 1.3448890496588796e-06,
+      "launch_vertical_velocity": 0.9759730100631714
+    },
+    {
+      "episode": 1,
+      "success": true,
+      "fitted_gravity": -9.78621493613841,
+      "ballistic_fit_rmse_m": 4.411408889377001e-05,
+      "fk_max_error_m": 1.9294327330810582e-06,
+      "launch_vertical_velocity": 0.8122413158416748
+    },
+    {
+      "episode": 2,
+      "success": true,
+      "fitted_gravity": -9.788056250744297,
+      "ballistic_fit_rmse_m": 3.901476821093021e-05,
+      "fk_max_error_m": 1.2669744997631657e-06,
+      "launch_vertical_velocity": 0.8230419754981995
+    },
+    {
+      "episode": 3,
+      "success": true,
+      "fitted_gravity": -9.788035594717499,
+      "ballistic_fit_rmse_m": 3.900763015137416e-05,
+      "fk_max_error_m": 1.2659583457991335e-06,
+      "launch_vertical_velocity": 0.8219073414802551
+    },
+    {
+      "episode": 4,
+      "success": true,
+      "fitted_gravity": -9.7878462616559,
+      "ballistic_fit_rmse_m": 4.965574138315918e-05,
+      "fk_max_error_m": 1.2883654716979425e-06,
+      "launch_vertical_velocity": 0.9759633541107178
+    },
+    {
+      "episode": 5,
+      "success": true,
+      "fitted_gravity": -9.787855115565637,
+      "ballistic_fit_rmse_m": 4.968913404915117e-05,
+      "fk_max_error_m": 1.2809229489587038e-06,
+      "launch_vertical_velocity": 0.9764305353164673
+    },
+    {
+      "episode": 6,
+      "success": true,
+      "fitted_gravity": -9.787849633248307,
+      "ballistic_fit_rmse_m": 4.964226684696765e-05,
+      "fk_max_error_m": 1.3536041482264046e-06,
+      "launch_vertical_velocity": 0.9764846563339233
+    },
+    {
+      "episode": 7,
+      "success": true,
+      "fitted_gravity": -9.78785237113199,
+      "ballistic_fit_rmse_m": 4.966399596040312e-05,
+      "fk_max_error_m": 1.3357651008473002e-06,
+      "launch_vertical_velocity": 0.9762324094772339
+    },
+    {
+      "episode": 8,
+      "success": true,
+      "fitted_gravity": -9.78785786818673,
+      "ballistic_fit_rmse_m": 4.9651008301076904e-05,
+      "fk_max_error_m": 1.3492371463761085e-06,
+      "launch_vertical_velocity": 0.9768679738044739
+    },
+    {
+      "episode": 9,
+      "success": true,
+      "fitted_gravity": -9.787845547710154,
+      "ballistic_fit_rmse_m": 4.967058603095306e-05,
+      "fk_max_error_m": 7.31168758052414e-07,
+      "launch_vertical_velocity": 0.9760172367095947
+    },
+    {
+      "episode": 10,
+      "success": true,
+      "fitted_gravity": -9.7862216900025,
+      "ballistic_fit_rmse_m": 4.409398704216003e-05,
+      "fk_max_error_m": 9.832198712593947e-07,
+      "launch_vertical_velocity": 0.8127496838569641
+    },
+    {
+      "episode": 11,
+      "success": true,
+      "fitted_gravity": -9.787889057463351,
+      "ballistic_fit_rmse_m": 4.96786013143833e-05,
+      "fk_max_error_m": 6.337756957674865e-07,
+      "launch_vertical_velocity": 0.9781801104545593
+    },
+    {
+      "episode": 12,
+      "success": true,
+      "fitted_gravity": -9.78631674844685,
+      "ballistic_fit_rmse_m": 4.409144660784878e-05,
+      "fk_max_error_m": 6.537975651018376e-07,
+      "launch_vertical_velocity": 0.8175660967826843
+    },
+    {
+      "episode": 13,
+      "success": true,
+      "fitted_gravity": -9.786136441406205,
+      "ballistic_fit_rmse_m": 4.412377981528147e-05,
+      "fk_max_error_m": 7.342447356626733e-07,
+      "launch_vertical_velocity": 0.8083446025848389
+    },
+    {
+      "episode": 14,
+      "success": true,
+      "fitted_gravity": -9.78643939646591,
+      "ballistic_fit_rmse_m": 4.410000132356579e-05,
+      "fk_max_error_m": 7.049846108338132e-07,
+      "launch_vertical_velocity": 0.8237001895904541
+    },
+    {
+      "episode": 15,
+      "success": true,
+      "fitted_gravity": -9.786100574959091,
+      "ballistic_fit_rmse_m": 4.411640377969601e-05,
+      "fk_max_error_m": 1.4769288748304882e-06,
+      "launch_vertical_velocity": 0.8066872954368591
+    },
+    {
+      "episode": 16,
+      "success": true,
+      "fitted_gravity": -9.787872371437789,
+      "ballistic_fit_rmse_m": 4.964969774235977e-05,
+      "fk_max_error_m": 1.1735613959136475e-06,
+      "launch_vertical_velocity": 0.9774826765060425
+    },
+    {
+      "episode": 17,
+      "success": true,
+      "fitted_gravity": -9.786307137945432,
+      "ballistic_fit_rmse_m": 4.4110165591004866e-05,
+      "fk_max_error_m": 9.533020854312339e-07,
+      "launch_vertical_velocity": 0.8169305324554443
+    },
+    {
+      "episode": 18,
+      "success": true,
+      "fitted_gravity": -9.786397773884616,
+      "ballistic_fit_rmse_m": 4.4090341515025596e-05,
+      "fk_max_error_m": 7.543660488293838e-07,
+      "launch_vertical_velocity": 0.821672797203064
+    },
+    {
+      "episode": 19,
+      "success": true,
+      "fitted_gravity": -9.787857655313,
+      "ballistic_fit_rmse_m": 4.9665260072213466e-05,
+      "fk_max_error_m": 5.362537364678801e-07,
+      "launch_vertical_velocity": 0.9764621257781982
+    },
+    {
+      "episode": 20,
+      "success": true,
+      "fitted_gravity": -9.786430159739435,
+      "ballistic_fit_rmse_m": 4.410898433140444e-05,
+      "fk_max_error_m": 4.917377460548676e-07,
+      "launch_vertical_velocity": 0.8232486248016357
+    },
+    {
+      "episode": 21,
+      "success": true,
+      "fitted_gravity": -9.787845089212885,
+      "ballistic_fit_rmse_m": 4.965642623405052e-05,
+      "fk_max_error_m": 6.895901535627573e-07,
+      "launch_vertical_velocity": 0.9758948683738708
+    },
+    {
+      "episode": 22,
+      "success": true,
+      "fitted_gravity": -9.787848493555098,
+      "ballistic_fit_rmse_m": 4.9672818173117386e-05,
+      "fk_max_error_m": 8.429972191345691e-07,
+      "launch_vertical_velocity": 0.9760591983795166
+    },
+    {
+      "episode": 23,
+      "success": true,
+      "fitted_gravity": -9.786498353234114,
+      "ballistic_fit_rmse_m": 4.41027415248787e-05,
+      "fk_max_error_m": 1.3468078341136549e-06,
+      "launch_vertical_velocity": 0.8265372514724731
+    },
+    {
+      "episode": 24,
+      "success": true,
+      "fitted_gravity": -9.786269471398173,
+      "ballistic_fit_rmse_m": 4.410356876027819e-05,
+      "fk_max_error_m": 1.1517267157841926e-06,
+      "launch_vertical_velocity": 0.8151835203170776
+    },
+    {
+      "episode": 25,
+      "success": true,
+      "fitted_gravity": -9.786491927295232,
+      "ballistic_fit_rmse_m": 4.411319751851736e-05,
+      "fk_max_error_m": 6.491892226401658e-07,
+      "launch_vertical_velocity": 0.8263165950775146
+    },
+    {
+      "episode": 26,
+      "success": true,
+      "fitted_gravity": -9.787843116037148,
+      "ballistic_fit_rmse_m": 4.966514212095114e-05,
+      "fk_max_error_m": 6.021253898724136e-07,
+      "launch_vertical_velocity": 0.976022481918335
+    },
+    {
+      "episode": 27,
+      "success": true,
+      "fitted_gravity": -9.787860288397304,
+      "ballistic_fit_rmse_m": 4.9660873232539184e-05,
+      "fk_max_error_m": 2.6375987302861393e-07,
+      "launch_vertical_velocity": 0.9768113493919373
+    },
+    {
+      "episode": 28,
+      "success": true,
+      "fitted_gravity": -9.786166520820421,
+      "ballistic_fit_rmse_m": 4.4112468027300584e-05,
+      "fk_max_error_m": 2.3663309158138506e-07,
+      "launch_vertical_velocity": 0.8101697564125061
+    },
+    {
+      "episode": 29,
+      "success": true,
+      "fitted_gravity": -9.787835224971676,
+      "ballistic_fit_rmse_m": 4.9656930493452045e-05,
+      "fk_max_error_m": 9.136020497106306e-07,
+      "launch_vertical_velocity": 0.9755627512931824
+    },
+    {
+      "episode": 30,
+      "success": true,
+      "fitted_gravity": -9.78784181259491,
+      "ballistic_fit_rmse_m": 4.967342467912289e-05,
+      "fk_max_error_m": 6.092522917731347e-07,
+      "launch_vertical_velocity": 0.9756707549095154
+    },
+    {
+      "episode": 31,
+      "success": true,
+      "fitted_gravity": -9.786499456617745,
+      "ballistic_fit_rmse_m": 4.409694837560029e-05,
+      "fk_max_error_m": 1.1517267157841926e-06,
+      "launch_vertical_velocity": 0.8269511461257935
+    },
+    {
+      "episode": 32,
+      "success": true,
+      "fitted_gravity": -9.787733502440407,
+      "ballistic_fit_rmse_m": 4.966169712575307e-05,
+      "fk_max_error_m": 1.1987646502508176e-06,
+      "launch_vertical_velocity": 0.9701531529426575
+    },
+    {
+      "episode": 33,
+      "success": true,
+      "fitted_gravity": -9.787835884880236,
+      "ballistic_fit_rmse_m": 4.965491077447157e-05,
+      "fk_max_error_m": 5.559213876663218e-07,
+      "launch_vertical_velocity": 0.9759836196899414
+    },
+    {
+      "episode": 34,
+      "success": true,
+      "fitted_gravity": -9.787843836532854,
+      "ballistic_fit_rmse_m": 4.966760299323381e-05,
+      "fk_max_error_m": 6.56788256140009e-07,
+      "launch_vertical_velocity": 0.9757909178733826
+    },
+    {
+      "episode": 35,
+      "success": true,
+      "fitted_gravity": -9.78650117996944,
+      "ballistic_fit_rmse_m": 4.4120577955046314e-05,
+      "fk_max_error_m": 1.6789854324582391e-07,
+      "launch_vertical_velocity": 0.8267887234687805
+    },
+    {
+      "episode": 36,
+      "success": true,
+      "fitted_gravity": -9.787847786159316,
+      "ballistic_fit_rmse_m": 4.965983819046613e-05,
+      "fk_max_error_m": 2.3655947881853268e-07,
+      "launch_vertical_velocity": 0.9760737419128418
+    },
+    {
+      "episode": 37,
+      "success": true,
+      "fitted_gravity": -9.787837684482014,
+      "ballistic_fit_rmse_m": 4.9655994409985194e-05,
+      "fk_max_error_m": 5.727135546087188e-07,
+      "launch_vertical_velocity": 0.9755768179893494
+    },
+    {
+      "episode": 38,
+      "success": true,
+      "fitted_gravity": -9.786423405875333,
+      "ballistic_fit_rmse_m": 4.408646169825385e-05,
+      "fk_max_error_m": 6.716557563091134e-07,
+      "launch_vertical_velocity": 0.8227198719978333
+    },
+    {
+      "episode": 39,
+      "success": true,
+      "fitted_gravity": -9.7865104645391,
+      "ballistic_fit_rmse_m": 4.4114426614786105e-05,
+      "fk_max_error_m": 1.2491870178849337e-06,
+      "launch_vertical_velocity": 0.8271469473838806
+    },
+    {
+      "episode": 40,
+      "success": true,
+      "fitted_gravity": -9.78785711985369,
+      "ballistic_fit_rmse_m": 4.9660439611047484e-05,
+      "fk_max_error_m": 1.2351693560003389e-06,
+      "launch_vertical_velocity": 0.9764484167098999
+    },
+    {
+      "episode": 41,
+      "success": true,
+      "fitted_gravity": -9.787821196592777,
+      "ballistic_fit_rmse_m": 4.9662701488775e-05,
+      "fk_max_error_m": 6.997615001785273e-07,
+      "launch_vertical_velocity": 0.9746993780136108
+    },
+    {
+      "episode": 42,
+      "success": true,
+      "fitted_gravity": -9.787867414754835,
+      "ballistic_fit_rmse_m": 4.9649231560535996e-05,
+      "fk_max_error_m": 7.856049034403367e-07,
+      "launch_vertical_velocity": 0.9772549271583557
+    },
+    {
+      "episode": 43,
+      "success": true,
+      "fitted_gravity": -9.787858454408234,
+      "ballistic_fit_rmse_m": 4.968041586074275e-05,
+      "fk_max_error_m": 6.320547885443532e-07,
+      "launch_vertical_velocity": 0.9765621423721313
+    },
+    {
+      "episode": 44,
+      "success": true,
+      "fitted_gravity": -9.78625727736432,
+      "ballistic_fit_rmse_m": 4.410541466460158e-05,
+      "fk_max_error_m": 6.919800179486989e-07,
+      "launch_vertical_velocity": 0.8145650625228882
+    },
+    {
+      "episode": 45,
+      "success": true,
+      "fitted_gravity": -9.786455345193687,
+      "ballistic_fit_rmse_m": 4.411897009723928e-05,
+      "fk_max_error_m": 8.08826437737543e-07,
+      "launch_vertical_velocity": 0.8240896463394165
+    },
+    {
+      "episode": 46,
+      "success": true,
+      "fitted_gravity": -9.786229077788905,
+      "ballistic_fit_rmse_m": 4.4112114014184176e-05,
+      "fk_max_error_m": 8.068158911399379e-07,
+      "launch_vertical_velocity": 0.8131793737411499
+    },
+    {
+      "episode": 47,
+      "success": true,
+      "fitted_gravity": -9.78783838041537,
+      "ballistic_fit_rmse_m": 4.965679597471593e-05,
+      "fk_max_error_m": 1.4450671232772258e-06,
+      "launch_vertical_velocity": 0.975666344165802
+    },
+    {
+      "episode": 48,
+      "success": true,
+      "fitted_gravity": -9.787847701009818,
+      "ballistic_fit_rmse_m": 4.9655546866982855e-05,
+      "fk_max_error_m": 1.3208331125273368e-06,
+      "launch_vertical_velocity": 0.9762786626815796
+    },
+    {
+      "episode": 49,
+      "success": true,
+      "fitted_gravity": -9.788061467147442,
+      "ballistic_fit_rmse_m": 3.897666659121706e-05,
+      "fk_max_error_m": 7.774233832961848e-07,
+      "launch_vertical_velocity": 0.8233129382133484
+    },
+    {
+      "episode": 50,
+      "success": false,
+      "fitted_gravity": -9.786302668593802,
+      "ballistic_fit_rmse_m": 4.40942914579563e-05,
+      "fk_max_error_m": 6.888790556147156e-07,
+      "launch_vertical_velocity": 0.8169652223587036
+    },
+    {
+      "episode": 51,
+      "success": true,
+      "fitted_gravity": -9.78784383653285,
+      "ballistic_fit_rmse_m": 4.96676029932362e-05,
+      "fk_max_error_m": 7.064604610489264e-07,
+      "launch_vertical_velocity": 0.9757764935493469
+    },
+    {
+      "episode": 52,
+      "success": true,
+      "fitted_gravity": -9.786493256937307,
+      "ballistic_fit_rmse_m": 4.410744327582312e-05,
+      "fk_max_error_m": 6.500010145316117e-07,
+      "launch_vertical_velocity": 0.8266063928604126
+    },
+    {
+      "episode": 53,
+      "success": true,
+      "fitted_gravity": -9.787848534492355,
+      "ballistic_fit_rmse_m": 4.9656186056253175e-05,
+      "fk_max_error_m": 7.001468425387094e-07,
+      "launch_vertical_velocity": 0.9761502742767334
+    },
+    {
+      "episode": 54,
+      "success": true,
+      "fitted_gravity": -9.787829542880543,
+      "ballistic_fit_rmse_m": 4.9666802009055964e-05,
+      "fk_max_error_m": 7.279383846519824e-07,
+      "launch_vertical_velocity": 0.9756978154182434
+    },
+    {
+      "episode": 55,
+      "success": true,
+      "fitted_gravity": -9.78784546583564,
+      "ballistic_fit_rmse_m": 4.9679491497505255e-05,
+      "fk_max_error_m": 1.3421549080581202e-06,
+      "launch_vertical_velocity": 0.9759604930877686
+    },
+    {
+      "episode": 56,
+      "success": true,
+      "fitted_gravity": -9.786514816276215,
+      "ballistic_fit_rmse_m": 4.409565462091796e-05,
+      "fk_max_error_m": 1.796082538157512e-06,
+      "launch_vertical_velocity": 0.8279106616973877
+    },
+    {
+      "episode": 57,
+      "success": true,
+      "fitted_gravity": -9.787842762339253,
+      "ballistic_fit_rmse_m": 4.967630841560142e-05,
+      "fk_max_error_m": 1.3598449119507293e-06,
+      "launch_vertical_velocity": 0.9758712649345398
+    },
+    {
+      "episode": 58,
+      "success": true,
+      "fitted_gravity": -9.787845421623407,
+      "ballistic_fit_rmse_m": 4.9684266944896845e-05,
+      "fk_max_error_m": 1.379040714996829e-06,
+      "launch_vertical_velocity": 0.9758862853050232
+    },
+    {
+      "episode": 59,
+      "success": true,
+      "fitted_gravity": -9.787850799141353,
+      "ballistic_fit_rmse_m": 4.965081254311681e-05,
+      "fk_max_error_m": 1.2906034170980578e-06,
+      "launch_vertical_velocity": 0.9764665365219116
+    },
+    {
+      "episode": 60,
+      "success": true,
+      "fitted_gravity": -9.787822568809599,
+      "ballistic_fit_rmse_m": 4.966244496985282e-05,
+      "fk_max_error_m": 1.2464018575647153e-06,
+      "launch_vertical_velocity": 0.9749398231506348
+    },
+    {
+      "episode": 61,
+      "success": true,
+      "fitted_gravity": -9.78782856857384,
+      "ballistic_fit_rmse_m": 4.9648212525239896e-05,
+      "fk_max_error_m": 1.2829202281769718e-06,
+      "launch_vertical_velocity": 0.9754214882850647
+    },
+    {
+      "episode": 62,
+      "success": true,
+      "fitted_gravity": -9.786457800147534,
+      "ballistic_fit_rmse_m": 4.4134506487958454e-05,
+      "fk_max_error_m": 1.5696423242616129e-06,
+      "launch_vertical_velocity": 0.8241480588912964
+    },
+    {
+      "episode": 63,
+      "success": true,
+      "fitted_gravity": -9.787855069715905,
+      "ballistic_fit_rmse_m": 4.967476507303982e-05,
+      "fk_max_error_m": 1.446930724617139e-06,
+      "launch_vertical_velocity": 0.9767585396766663
+    }
+  ],
+  "demo_checks": [
+    {
+      "seed": 500000,
+      "physical_checks": [
+        {
+          "episode": 0,
+          "success": true,
+          "fitted_gravity": -9.786466117886008,
+          "ballistic_fit_rmse_m": 4.4114900827450765e-05,
+          "fk_max_error_m": 1.6125268294155278e-07,
+          "launch_vertical_velocity": 0.8248677253723145
+        }
+      ],
+      "video_frames": 1060,
+      "video_seconds": 17.666666666666668,
+      "video_sha256": "1b8cfd16403296205ddd55fde683d082088a92dac4fccad267f3408eb609937c"
+    }
+  ],
+  "kobe_reference_commands_verified": true,
+  "reference_sha256": "ddee41d7efff96a20797b62295de3518b6989a9a54da3f3116620502776fb4ad",
+  "parameter_sha256": "455b6c85b568e14bc7fe734d498dc09639416de7b2fc7e5a3efdb1a0e64c3a2f"
+}

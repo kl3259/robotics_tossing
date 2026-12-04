@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "seed_splits_disjoint": true,
+  "matched_test_contexts": true,
+  "target_uses_delta": false,
+  "delta_frozen_during_finetuning": true,
+  "trajectory_checks": {
+    "pretrain_source": {
+      "joint_rmse_deg": 0.336383193731308,
+      "success_count": 256,
+      "episodes": 256,
+      "fk_vs_physx_max_m": 2.1502678867744377e-06,
+      "sampled_tip_rmse_mm": 4.576426151547708,
+      "max_joint_speed_rad_s": 1.9810419082641602
+    },
+    "pretrain_target": {
+      "joint_rmse_deg": 2.965019941329956,
+      "success_count": 256,
+      "episodes": 256,
+      "fk_vs_physx_max_m": 2.116176710503249e-06,
+      "sampled_tip_rmse_mm": 13.84370407035244,
+      "max_joint_speed_rad_s": 2.2999885082244873
+    },
+    "finetune_source": {
+      "joint_rmse_deg": 2.751244068145752,
+      "success_count": 256,
+      "episodes": 256,
+      "fk_vs_physx_max_m": 2.4376623905251457e-06,
+      "sampled_tip_rmse_mm": 13.856002538797432,
+      "max_joint_speed_rad_s": 2.259725570678711
+    },
+    "finetune_target": {
+      "joint_rmse_deg": 1.0462958812713623,
+      "success_count": 256,
+      "episodes": 256,
+      "fk_vs_physx_max_m": 2.4621846559785397e-06,
+      "sampled_tip_rmse_mm": 6.432503017891748,
+      "max_joint_speed_rad_s": 2.3405797481536865
+    }
+  },
+  "verified_demos": [
+    {
+      "seed": 500000,
+      "stage": "pretrain",
+      "rmse_deg": 3.0283415265567504,
+      "peak_deg": 10.26249327040662,
+      "success": true
+    },
+    {
+      "seed": 500000,
+      "stage": "finetune",
+      "rmse_deg": 1.0822989692755267,
+      "peak_deg": 2.920821115529233,
+      "success": true
+    },
+    {
+      "seed": 500001,
+      "stage": "pretrain",
+      "rmse_deg": 2.9325105574068866,
+      "peak_deg": 9.67579026598628,
+      "success": true
+    },
+    {
+      "seed": 500001,
+      "stage": "finetune",
+      "rmse_deg": 1.0187209004384035,
+      "peak_deg": 2.78552189826045,
+      "success": true
+    },
+    {
+      "seed": 500002,
+      "stage": "pretrain",
+      "rmse_deg": 2.9534047464081903,
+      "peak_deg": 9.985437745782454,
+      "success": true
+    },
+    {
+      "seed": 500002,
+      "stage": "finetune",
+      "rmse_deg": 1.0604967920014345,
+      "peak_deg": 2.8620746584779533,
+      "success": true
+    }
+  ],
+  "checkpoint_sha256": {
+    "delta_best.pt": "acc7745f761f373180cb10f2ec28038524961eaacafde55b41307df1f2f9d96a",
+    "finetune_best.pt": "9537669b343c14f8ec1528f318f34dd728f8d5c54e94a998e1925e3cfd876c20",
+    "pretrain_best.pt": "6a6725099d8033b6d1ed934825d4878c25b0c6d5628cfbd2608ae9ace89db5ce"
+  },
+  "reference_sha256": "ddee41d7efff96a20797b62295de3518b6989a9a54da3f3116620502776fb4ad",
+  "scope": "sim-to-sim pose tracking; no physical shot or real hardware validation"
+}

@@ -1,0 +1,47 @@
+{
+  "iteration": 11,
+  "parameters": [
+    -0.20671430221859888,
+    0.2393036906366805,
+    0.31317833392793964,
+    0.01957720755071659,
+    0.01960123713001804,
+    0.05657420637416789
+  ],
+  "success": true,
+  "pickup": true,
+  "held_in_shooting_pose": true,
+  "free_flight": true,
+  "rim_entry": true,
+  "retained_2s": true,
+  "reward": 15.497429688148728,
+  "rim_distance_m": 0.0046843066811561584,
+  "release_command_s": 7.674944731136402,
+  "flight_start_s": 7.733333333333333,
+  "flight_duration_s": 0.43333333333333335,
+  "flight_travel_m": 0.6183847784996033,
+  "launch_position": [
+    -0.06692981719970703,
+    -0.03980064392089844,
+    0.5074308514595032
+  ],
+  "launch_velocity": [
+    1.4899036884307861,
+    -0.0376177541911602,
+    0.9756233096122742
+  ],
+  "rim_crossing_xy": [
+    0.5190757513046265,
+    -0.05459222570061684
+  ],
+  "final_ball": [
+    0.5555734634399414,
+    -0.0916299819946289,
+    0.02799999713897705
+  ],
+  "max_ball_height_m": 0.5538347363471985,
+  "gravity_median_az": -9.79803466796875,
+  "gravity_check": true,
+  "retargeted_reference_tracking_rmse_deg": 20.91832160949707,
+  "ball_to_cup_xy_m": 0.5447074770927429
+}

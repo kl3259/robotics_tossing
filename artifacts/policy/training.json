@@ -1,0 +1,210 @@
+{
+  "history": [
+    {
+      "step": 0,
+      "loss": 1.3077088594436646,
+      "validation_mae_rad": 0.3920409679412842,
+      "validation_mse": 0.3886551856994629
+    },
+    {
+      "step": 200,
+      "loss": 0.004544682800769806,
+      "validation_mae_rad": 0.02103796787559986,
+      "validation_mse": 0.0014776877360418439
+    },
+    {
+      "step": 400,
+      "loss": 0.0013689210172742605,
+      "validation_mae_rad": 0.010967455804347992,
+      "validation_mse": 0.0003731277247425169
+    },
+    {
+      "step": 600,
+      "loss": 0.00027767528081312776,
+      "validation_mae_rad": 0.007304960861802101,
+      "validation_mse": 0.0001621178089408204
+    },
+    {
+      "step": 800,
+      "loss": 0.00016183221305254847,
+      "validation_mae_rad": 0.0058227414265275,
+      "validation_mse": 0.0001079843714251183
+    },
+    {
+      "step": 1000,
+      "loss": 0.00040928233647719026,
+      "validation_mae_rad": 0.004906260874122381,
+      "validation_mse": 7.067951082717627e-05
+    },
+    {
+      "step": 1200,
+      "loss": 8.413897012360394e-05,
+      "validation_mae_rad": 0.004006722941994667,
+      "validation_mse": 4.6024688344914466e-05
+    },
+    {
+      "step": 1400,
+      "loss": 6.880759610794485e-05,
+      "validation_mae_rad": 0.0038240069989115,
+      "validation_mse": 3.9025886508170515e-05
+    },
+    {
+      "step": 1600,
+      "loss": 0.00013728326302953064,
+      "validation_mae_rad": 0.004107375163584948,
+      "validation_mse": 5.087091994937509e-05
+    },
+    {
+      "step": 1800,
+      "loss": 0.00010118574573425576,
+      "validation_mae_rad": 0.0035065612755715847,
+      "validation_mse": 3.374525476829149e-05
+    },
+    {
+      "step": 2000,
+      "loss": 5.448179945233278e-05,
+      "validation_mae_rad": 0.0035313430707901716,
+      "validation_mse": 3.483562613837421e-05
+    },
+    {
+      "step": 2200,
+      "loss": 2.9660332074854523e-05,
+      "validation_mae_rad": 0.0026178709231317043,
+      "validation_mse": 1.7108794054365717e-05
+    },
+    {
+      "step": 2400,
+      "loss": 3.5752167605096474e-05,
+      "validation_mae_rad": 0.002799510955810547,
+      "validation_mse": 1.978730142582208e-05
+    },
+    {
+      "step": 2600,
+      "loss": 0.00018057532724924386,
+      "validation_mae_rad": 0.002685901941731572,
+      "validation_mse": 2.0880164811387658e-05
+    },
+    {
+      "step": 2800,
+      "loss": 3.743961497093551e-05,
+      "validation_mae_rad": 0.0027341791428625584,
+      "validation_mse": 1.8462533262209035e-05
+    },
+    {
+      "step": 3000,
+      "loss": 4.022316716145724e-05,
+      "validation_mae_rad": 0.0028509004041552544,
+      "validation_mse": 2.0085275536985137e-05
+    },
+    {
+      "step": 3200,
+      "loss": 3.020696749445051e-05,
+      "validation_mae_rad": 0.002593653043732047,
+      "validation_mse": 1.621420778974425e-05
+    },
+    {
+      "step": 3400,
+      "loss": 1.9901721316273324e-05,
+      "validation_mae_rad": 0.0022156983613967896,
+      "validation_mse": 1.124249683925882e-05
+    },
+    {
+      "step": 3600,
+      "loss": 1.8530638044467196e-05,
+      "validation_mae_rad": 0.0018448666669428349,
+      "validation_mse": 7.616592938575195e-06
+    },
+    {
+      "step": 3800,
+      "loss": 0.0009516365244053304,
+      "validation_mae_rad": 0.011329608969390392,
+      "validation_mse": 0.00025045519578270614
+    },
+    {
+      "step": 4000,
+      "loss": 0.00013338644930627197,
+      "validation_mae_rad": 0.003146531293168664,
+      "validation_mse": 2.5993669623858295e-05
+    },
+    {
+      "step": 4200,
+      "loss": 5.484850134962471e-06,
+      "validation_mae_rad": 0.0013625597348436713,
+      "validation_mse": 4.087752586201532e-06
+    },
+    {
+      "step": 4400,
+      "loss": 5.121401954966132e-06,
+      "validation_mae_rad": 0.0013357317075133324,
+      "validation_mse": 3.880781150655821e-06
+    },
+    {
+      "step": 4600,
+      "loss": 4.79212303616805e-06,
+      "validation_mae_rad": 0.0013009610120207071,
+      "validation_mse": 3.6485737382463412e-06
+    },
+    {
+      "step": 4800,
+      "loss": 4.68244070361834e-06,
+      "validation_mae_rad": 0.0012656905455514789,
+      "validation_mse": 3.4569536637718556e-06
+    },
+    {
+      "step": 5000,
+      "loss": 4.35490164818475e-06,
+      "validation_mae_rad": 0.001238674158230424,
+      "validation_mse": 3.2734785690990975e-06
+    },
+    {
+      "step": 5200,
+      "loss": 4.04866705139284e-06,
+      "validation_mae_rad": 0.0012097380822524428,
+      "validation_mse": 3.113890670647379e-06
+    },
+    {
+      "step": 5400,
+      "loss": 3.6251999517844524e-06,
+      "validation_mae_rad": 0.0011773818405345082,
+      "validation_mse": 2.921509121733834e-06
+    },
+    {
+      "step": 5600,
+      "loss": 3.6634392017731443e-06,
+      "validation_mae_rad": 0.0011426801793277264,
+      "validation_mse": 2.745097845036071e-06
+    },
+    {
+      "step": 5800,
+      "loss": 3.561622406778042e-06,
+      "validation_mae_rad": 0.0011249659582972527,
+      "validation_mse": 2.6340389922552276e-06
+    },
+    {
+      "step": 6000,
+      "loss": 3.191677933500614e-06,
+      "validation_mae_rad": 0.0010800957679748535,
+      "validation_mse": 2.4226796995208133e-06
+    }
+  ],
+  "train_episodes": [
+    "episode_000.npz",
+    "episode_001.npz",
+    "episode_002.npz",
+    "episode_003.npz",
+    "episode_004.npz",
+    "episode_005.npz",
+    "episode_006.npz",
+    "episode_007.npz",
+    "episode_008.npz",
+    "episode_009.npz"
+  ],
+  "validation_episodes": [
+    "episode_010.npz",
+    "episode_011.npz"
+  ],
+  "seed": 6341,
+  "seconds": 7.5871617794036865,
+  "architecture": "Episode clock + 16 Fourier features -> 3x256 ELU -> 6 joint position targets",
+  "limitations": "Fixed cup, +/-2mm ball reset. Open-loop clock-conditioned neural trajectory with servo tracking. No visual policy, PPO, or real-hardware validation."
+}

@@ -1,0 +1,101 @@
+{
+  "started_utc": "2026-11-30T22:24:48.735684+00:00",
+  "controller_sha256": "beec78f673a13550359fd6f94cb900e0d249acbde9670b6752951011f8dd59a9",
+  "completed": true,
+  "empty_gripper": true,
+  "physical_ball_thrown": false,
+  "operation": "empty_hand_toss_cycle",
+  "requested_observation_cycles": 0,
+  "shoulder_wrist_profile": true,
+  "port": "COM3",
+  "usb_serial": "5A68012990",
+  "max_tracking_error_deg": 0.966796875,
+  "rows": 501,
+  "before": {
+    "positions_raw": {
+      "shoulder_pan": 2056,
+      "shoulder_lift": 1302,
+      "elbow_flex": 2592,
+      "wrist_flex": 1449,
+      "wrist_roll": 1907,
+      "gripper": 2036
+    },
+    "Status": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    },
+    "Present_Temperature": {
+      "shoulder_pan": 31,
+      "shoulder_lift": 30,
+      "elbow_flex": 31,
+      "wrist_flex": 33,
+      "wrist_roll": 32,
+      "gripper": 34
+    },
+    "Present_Load": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    }
+  },
+  "enabled_torque_readback": {
+    "shoulder_pan": 1,
+    "shoulder_lift": 1,
+    "elbow_flex": 1,
+    "wrist_flex": 1,
+    "wrist_roll": 1,
+    "gripper": 0
+  },
+  "feedback_wait_samples": 0,
+  "return_error_deg": {
+    "shoulder_pan": 0.0,
+    "shoulder_lift": -0.3515625,
+    "elbow_flex": 0.087890625,
+    "wrist_flex": 0.17578125,
+    "wrist_roll": 0.0,
+    "gripper": 0.0
+  },
+  "duration_s": 20.00403589999769,
+  "final_health": {
+    "Status": {
+      "shoulder_pan": 0,
+      "shoulder_lift": 0,
+      "elbow_flex": 0,
+      "wrist_flex": 0,
+      "wrist_roll": 0,
+      "gripper": 0
+    },
+    "Present_Temperature": {
+      "shoulder_pan": 31,
+      "shoulder_lift": 30,
+      "elbow_flex": 31,
+      "wrist_flex": 32,
+      "wrist_roll": 32,
+      "gripper": 34
+    },
+    "Present_Load": {
+      "shoulder_pan": 0,
+      "shoulder_lift": -28,
+      "elbow_flex": 0,
+      "wrist_flex": 20,
+      "wrist_roll": 0,
+      "gripper": 0
+    }
+  },
+  "final_torque": {
+    "shoulder_pan": 0,
+    "shoulder_lift": 0,
+    "elbow_flex": 0,
+    "wrist_flex": 0,
+    "wrist_roll": 0,
+    "gripper": 0
+  },
+  "end_state": "returned_to_initial_rest_and_torque_disabled"
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.0014507999876514077,
+    "goal": 2871,
+    "Present_Position": 2882,
+    "Present_Load": 28,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.10420619999058545,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.20684780000010505,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.3090819999924861,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.4111290999862831,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.5141996999882394,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.6171027999953367,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.7196254999871599,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.8227265999885276,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 0.9257756999868434,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.0289163999987068,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.1318940999917686,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.235469599996577,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.3378058999951463,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.4402414999931352,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.543236399986199,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.6461270999861881,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.7488272999908077,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.8507932999928016,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "one_degree_step",
+    "time_s": 1.9528563999920152,
+    "goal": 2871,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.001497599994763732,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 52,
+    "Present_Current": 2,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.10345729999244213,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.2053038000012748,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.3074000999913551,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.4093479000002844,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.5114150000008522,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.6141422999935457,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.7165487999882316,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.8189089999941643,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 0.920871199996327,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.0234715999977197,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.125998299990897,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.2287014999892563,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.331341600001906,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.4342816999997012,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.5373985999904107,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.640262699991581,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.743421599996509,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 1,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.8457548000005772,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  },
+  {
+    "phase": "restore_held_goal",
+    "time_s": 1.9477940999931889,
+    "goal": 2878,
+    "Present_Position": 2881,
+    "Present_Load": 24,
+    "Present_Current": 0,
+    "Present_Temperature": 31,
+    "Status": 0
+  }
+]

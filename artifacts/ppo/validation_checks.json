@@ -1,0 +1,13 @@
+{
+  "ppo_math": {
+    "tanh_ratio_matches_change_of_variables": true,
+    "ppo_upper_clip_gradient_zero": true
+  },
+  "physical_metrics": {
+    "original_success": true,
+    "continuous_contact_rejected": true,
+    "wrong_cup_rejected": true,
+    "missing_lift_rejected": true,
+    "translation_invariance": true
+  }
+}

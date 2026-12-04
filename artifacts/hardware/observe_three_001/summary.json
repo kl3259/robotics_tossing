@@ -1,0 +1,30 @@
+{
+  "observation_cycles_executed": 3,
+  "full_throw_completed": false,
+  "all_torque_off_verified": true,
+  "no_servo_alarms_verified": true,
+  "cycle_measurements": [
+    {
+      "cycle": 1,
+      "actual_excursion_deg": {
+        "shoulder_lift": 2.637,
+        "elbow_flex": 0.264
+      }
+    },
+    {
+      "cycle": 2,
+      "actual_excursion_deg": {
+        "shoulder_lift": 1.934,
+        "elbow_flex": 0.176
+      }
+    },
+    {
+      "cycle": 3,
+      "actual_excursion_deg": {
+        "shoulder_lift": 1.934,
+        "elbow_flex": 0.176
+      }
+    }
+  ],
+  "awaiting": "User observations of physical elbow motion / interference"
+}

@@ -1,0 +1,26 @@
+{
+  "control_hz": 60,
+  "physics_hz": 240,
+  "episode_steps": 240,
+  "source": {
+    "kp": 17.8,
+    "kd": 0.6,
+    "delay_steps": 0,
+    "effort_limit": 2.5,
+    "velocity_limit": 6.0
+  },
+  "target": {
+    "kp": 8.9,
+    "kd": 0.9,
+    "delay_steps": 1,
+    "effort_limit": 2.5,
+    "velocity_limit": 6.0
+  },
+  "tracking_action_scale_rad": 0.35,
+  "delta_scale_rad": 0.4,
+  "tracking_success_rmse_deg": 5.0,
+  "tracking_success_peak_deg": 15.0,
+  "pose_only": true,
+  "target_is_synthetic": true,
+  "real_hardware_used": false
+}
